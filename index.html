@@ -1,0 +1,1030 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Naturtöpfe</title>
+<meta name="description" content="Förderprogramme für Umwelt, Klima, Natur und BNE finden: EU, Bund, Länder und Stiftungen. Kostenlos, ohne Anmeldung, ohne Gewähr.">
+<link rel="canonical" href="https://naturtoepfe.de/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Naturtöpfe – Förderung für Natur, Klima und BNE">
+<meta property="og:description" content="Förderprogramme von EU, Bund, Ländern und Stiftungen, passend zu Deinem Vorhaben. Kostenlos und ohne Anmeldung.">
+<meta property="og:url" content="https://naturtoepfe.de/">
+<meta property="og:locale" content="de_DE">
+<meta property="og:site_name" content="Naturtöpfe">
+<meta property="og:image" content="https://naturtoepfe.de/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Naturtöpfe", "url": "https://naturtoepfe.de/", "inLanguage": "de", "description": "Förderprogramme für Umwelt, Klima, Natur und Bildung für nachhaltige Entwicklung, passend zum eigenen Vorhaben.", "publisher": {"@type": "Person", "name": "Björn Rodday"}}</script>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="assets/fonts.css">
+<script>var t;try{t=localStorage.getItem("naturtoepfe-thema")}catch(e){}if(t!=="auto")document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light")</script>
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)} body{margin:0} [hidden]{display:none!important}</style>
+</head>
+<body>
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+/* Layout: links ein Antragsbogen (sticky am Desktop), rechts die Trefferliste; am Handy untereinander. Fristen als Eingangsstempel. */
+:root {
+  --paper: #f9f6ee; --surface: #ffffff; --ink: #233958; --muted: #566375; --line: #d7d1c5; --kontur: #748092;
+  --accent: #985d46; --accent-soft: #f5ebe4; --knopf: #233958; --knopf-text: #ffffff; --slate: #233958; --slate-soft: #eef1f5;
+  --stamp: #9d3940; --calm: #3f6152; --bildgrund: transparent; --bildrand: 0px;
+  --font-display: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --font-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --font-mono: var(--font-body);
+  --r: 8px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --paper: #151e2b; --surface: #202d3e; --ink: #f3eee3; --muted: #afbacb; --line: #3b4b61; --kontur: #74849a;
+  --accent: #e0a78b; --accent-soft: #33323a; --knopf: #d4e1f3; --knopf-text: #151e2b; --slate: #f3eee3; --slate-soft: #2b3a4e;
+  --stamp: #ffacab; --calm: #a9cdb9; --bildgrund: #f9f6ee; --bildrand: 8px; color-scheme: dark; } }
+:root[data-theme="dark"] { --paper: #151e2b; --surface: #202d3e; --ink: #f3eee3; --muted: #afbacb; --line: #3b4b61; --kontur: #74849a;
+  --accent: #e0a78b; --accent-soft: #33323a; --knopf: #d4e1f3; --knopf-text: #151e2b; --slate: #f3eee3; --slate-soft: #2b3a4e;
+  --stamp: #ffacab; --calm: #a9cdb9; --bildgrund: #f9f6ee; --bildrand: 8px; color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  background: var(--paper); color: var(--ink);
+  font: 18px/1.45 var(--font-body);
+  padding-left: max(20px, env(safe-area-inset-left, 0px));
+  padding-right: max(20px, env(safe-area-inset-right, 0px));
+}
+a { color: var(--accent); text-underline-offset: 3px; }
+h1, h2, h3 { font-variant-numeric: lining-nums; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.wrap { max-width: 1200px; margin: 0 auto; }
+
+/* Darstellung wählen */
+.thema { display: inline-flex; gap: 2px; }
+.thema button { font: inherit; color: var(--muted); background: none; border: 0; border-radius: 6px; padding: 4px 9px; cursor: pointer; }
+.thema button[aria-pressed="true"] { color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 5px; }
+
+/* Raster */
+.grid { display: grid; grid-template-columns: minmax(300px, 360px) minmax(0, 1fr); gap: 32px; padding-block: 24px 64px; align-items: start; }
+@media (max-width: 860px) { .grid { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
+
+/* Antragsbogen */
+form.bogen {
+  position: sticky; top: calc(env(safe-area-inset-top, 0px) + 16px);
+  background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+  padding: 24px; display: grid; gap: 22px; max-height: calc(100vh - 32px); overflow: auto;
+}
+@media (max-width: 860px) { form.bogen { position: static; max-height: none; } }
+.bogen-kopf { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.bogen-kopf h2 { font-family: var(--font-display); font-size: 1.15rem; margin: 0; color: var(--slate); }
+button.link { background: none; border: 0; color: var(--accent); font: inherit; font-size: 0.9rem; cursor: pointer; padding: 0; text-decoration: underline; text-underline-offset: 3px; }
+fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; min-width: 0; }
+legend { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); padding: 0; margin-bottom: 8px; display: flex; gap: 8px; }
+legend .nr { color: var(--slate); font-weight: 500; }
+legend .opt { }
+select, input[type="search"] {
+  width: 100%; font: inherit; font-size: 0.97rem; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--kontur); border-radius: var(--r); padding: 9px 10px;
+}
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { position: relative; }
+.chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.chip span {
+  display: inline-block; padding: 5px 10px; border: 1px solid var(--line); border-radius: 8px;
+  font-size: 0.88rem; line-height: 1.3; background: var(--paper); color: var(--ink); cursor: pointer; user-select: none;
+}
+.chip input:checked + span { background: var(--knopf); border-color: var(--knopf); color: var(--knopf-text); }
+.chip input:focus-visible + span { outline: 2px solid var(--accent); outline-offset: 2px; }
+.hilfe { font-size: 0.8rem; color: var(--muted); margin: 0; }
+
+/* Ergebnisse */
+.ergebnis-kopf { display: grid; gap: 12px; margin-bottom: 16px; }
+.zeile { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px 16px; }
+.ergebnis-kopf h2 { font-family: var(--font-display); font-size: clamp(1.25rem, 2.4vw, 1.6rem); margin: 0; text-wrap: balance; color: var(--slate); }
+.ergebnis-kopf h2 .zahl { font-variant-numeric: tabular-nums; color: var(--slate); }
+.sort { display: flex; gap: 8px; align-items: center; font-size: 0.9rem; color: var(--muted); }
+.sort select { width: auto; padding: 6px 8px; }
+.ebenen { display: flex; flex-wrap: wrap; gap: 6px; }
+.ebenen button {
+  font: inherit; font-size: 0.88rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+  border-radius: 8px; padding: 4px 11px; cursor: pointer; display: inline-flex; gap: 6px; align-items: baseline;
+}
+.ebenen button[aria-pressed="true"] { border-color: var(--knopf); background: var(--knopf); color: var(--knopf-text); }
+.ebenen .n { font-family: var(--font-mono); font-size: 0.8rem; opacity: 0.75; }
+label.schalter { display: inline-flex; gap: 8px; align-items: center; font-size: 0.88rem; color: var(--muted); cursor: pointer; }
+
+.liste { display: grid; gap: 0; border-bottom: 1px solid var(--line); }
+article.prog {
+  border-top: 1px solid var(--line); padding: 24px 0; display: grid; gap: 12px; min-width: 0;
+}
+article.prog.ruht { opacity: 0.78; }
+.prog-kopf { display: flex; gap: 16px 24px; justify-content: space-between; align-items: flex-start; }
+.prog-titel { min-width: 0; display: grid; gap: 4px; }
+.geber { font-size: 0.88rem; line-height: 1.4; color: var(--muted); }
+.ebene { color: var(--accent); font-weight: 600; }
+.prog h3 { font-family: var(--font-display); font-weight: 600; font-size: 1.56rem; line-height: 1.15; margin: 0; text-wrap: balance; overflow-wrap: anywhere; }
+
+/* Fördersumme und Frist, beschriftet und ohne Rahmen */
+.werte { flex: none; display: grid; grid-template-columns: 10.5rem 9.5rem; gap: 24px; }
+.werte > div { border-left: 1px solid var(--line); padding-left: 16px; min-width: 0; }
+.werte .k, .werte .t { display: block; font-size: 0.8rem; line-height: 1.4; color: var(--muted); }
+.werte .d { display: block; font-size: 1.22rem; line-height: 1.25; font-weight: 600; font-variant-numeric: tabular-nums; }
+.werte .d.klein { font-size: 1rem; }
+.stempel.eil .d, .stempel.eil .t { color: var(--stamp); }
+.stempel.ruhig .d { color: var(--calm); }
+.stempel.vor .d { font-weight: 400; font-style: italic; }
+@media (max-width: 760px) { .prog-kopf { flex-direction: column; } .werte { grid-template-columns: 1fr 1fr; width: 100%; gap: 16px; } .werte > div { padding-left: 12px; } }
+
+.fakten { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.88rem; color: var(--muted); }
+.fakten b { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+.prog p.kurz { margin: 0; max-width: 72ch; }
+.warum { font-size: 0.8rem; color: var(--muted); }
+.warum em { font-style: normal; color: var(--ink); }
+.warum em + em::before { content: "· "; color: var(--muted); }
+details.mehr summary { cursor: pointer; font-size: 0.9rem; color: var(--accent); width: fit-content; }
+details.mehr dl { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 14px; margin: 10px 0 0; font-size: 0.9rem; }
+details.mehr dt { color: var(--muted); }
+details.mehr dd { margin: 0; overflow-wrap: anywhere; }
+@media (max-width: 520px) { details.mehr dl { grid-template-columns: minmax(0, 1fr); } details.mehr dd { margin-bottom: 6px; } }
+.fuss { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; justify-content: space-between; font-size: 0.8rem; color: var(--muted); }
+.fuss a { font-weight: 600; }
+.fuss a.detail { font-weight: 500; color: var(--muted); }
+.pruefen { font-size: 0.88rem; line-height: 1.45; border-left: 2px solid var(--stamp); padding: 2px 0 2px 10px; color: var(--ink); }
+.pruefen b { color: var(--stamp); font-weight: 600; }
+.summen-hinweis { font-size: 0.88rem; margin: -6px 0 14px; padding: 8px 12px; background: var(--slate-soft); border-radius: var(--r); line-height: 1.5; }
+.summen-hinweis .link { font-size: inherit; }
+.erfasst { font-size: 0.8rem; color: var(--muted); margin: -4px 0 14px; line-height: 1.45; }
+.unsicher { color: var(--stamp); }
+.leer { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 24px; color: var(--muted); }
+.mehr-laden { justify-self: center; font: inherit; border: 1px solid var(--line); background: var(--surface); color: var(--ink); border-radius: 8px; padding: 8px 18px; cursor: pointer; }
+
+footer.seite { border-top: 1px solid var(--line); padding-block: 24px 40px; font-size: 0.88rem; color: var(--muted); display: grid; gap: 8px; }
+footer.seite p { margin: 0; max-width: 80ch; }
+
+/* Handy: Sprung zu den Ergebnissen */
+.springen { display: none; }
+@media (max-width: 860px) {
+  .springen {
+    display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 5;
+    padding: 10px max(16px, env(safe-area-inset-right, 0px)) calc(10px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+    background: var(--paper); border-top: 1px solid var(--line);
+  }
+  .springen { gap: 8px; }
+  .springen:has(#springen-merk:not([hidden])) { display: flex; }
+  .springen a { flex: 1; }
+  #springen-merk { font: inherit; font-weight: 600; color: var(--accent); background: var(--surface); border: 1px solid var(--accent); border-radius: var(--r); padding: 10px 14px; }
+  .springen a { display: block; text-align: center; background: var(--knopf); color: var(--knopf-text); border-radius: var(--r); padding: 10px; text-decoration: none; font-weight: 600; }
+  footer.seite { padding-bottom: 96px; }
+}
+/* Merkliste */
+.merk-btn { font: inherit; font-size: 0.8rem; font-weight: 600; color: var(--accent); background: transparent; border: 1px solid var(--accent); border-radius: 8px; padding: 3px 12px; cursor: pointer; }
+.merk-btn[aria-pressed="true"] { background: var(--accent-soft); }
+.merk-btn[aria-pressed="true"]::before { content: "✓ "; }
+.merk-auf { font: inherit; font-size: 0.88rem; font-weight: 600; color: var(--knopf-text); background: var(--knopf); border: 0; border-radius: 8px; padding: 6px 14px; cursor: pointer; }
+.merk-auf .n { font-family: var(--font-mono); font-weight: 500; margin-left: 4px; }
+.kopf-rechts { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+body.merk-offen { overflow: hidden; }
+.merk { position: fixed; inset: 0; z-index: 20; background: var(--paper); overflow: auto; padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) 48px max(16px, env(safe-area-inset-left, 0px)); }
+.merk-innen { max-width: 1280px; margin: 0 auto; }
+.merk-kopf { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 16px; padding-block: 16px; border-bottom: 1px solid var(--line); }
+.merk-kopf h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.6rem, 4vw, 2.4rem); margin: 0; }
+.merk-kopf h2 span { color: var(--accent); }
+.merk-kopf .stand { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); }
+.merk-aktionen { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0 20px; }
+.merk-aktionen button { font: inherit; font-size: 0.88rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 6px 14px; cursor: pointer; }
+.merk-aktionen button.haupt { background: var(--knopf); border-color: var(--knopf); color: var(--knopf-text); font-weight: 600; }
+.merk-aktionen .meldung { font-size: 0.8rem; color: var(--calm); }
+.merk-zu { font: inherit; font-size: 0.9rem; background: transparent; border: 1px solid var(--line); border-radius: 8px; padding: 6px 14px; cursor: pointer; color: var(--ink); }
+.merk-scroll { overflow-x: auto; padding-bottom: 8px; }
+.merk-raster { display: grid; grid-template-columns: repeat(var(--n, 1), minmax(240px, 1fr)); column-gap: 16px; }
+.merk-spalte { display: grid; grid-row: span var(--zr, 12); grid-template-rows: subgrid; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 0 16px; }
+.merk-spalte > * { padding: 10px 0; border-bottom: 1px solid var(--line); }
+.merk-spalte > *:last-child { border-bottom: 0; }
+.merk-zelle .lab { display: block; font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); margin-bottom: 2px; }
+.merk-zelle div { font-size: 0.9rem; line-height: 1.45; }
+.merk-zelle.ohne div { color: var(--muted); }
+.merk-zelle.warn div { color: var(--stamp); }
+.merk-name .geber { font-size: 0.8rem; color: var(--muted); }
+.merk-name h3 { font-family: var(--font-display); font-size: 1.08rem; line-height: 1.2; margin: 4px 0 6px; }
+.merk-name h3 a { color: var(--ink); }
+.merk-raus { font: inherit; font-size: 0.8rem; color: var(--muted); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; }
+.merk-fuss a { font-weight: 600; font-size: 0.9rem; }
+.merk-hinweis { font-size: 0.8rem; color: var(--muted); margin-top: 20px; max-width: 80ch; }
+@media (max-width: 760px) {
+  .merk-raster { grid-template-columns: 1fr; row-gap: 16px; }
+  .merk-spalte { display: block; grid-row: auto; }
+}
+@media print {
+  body.merk-offen > .wrap, body.merk-offen > .springen { display: none !important; }
+  body.merk-offen { overflow: visible; }
+  .merk { position: static; overflow: visible; padding: 0; background: #fff; color: #000; }
+  .merk-aktionen, .merk-zu, .merk-raus { display: none !important; }
+  .merk-scroll { overflow: visible; }
+  .merk-raster { grid-template-columns: repeat(var(--n, 1), 1fr); column-gap: 8px; }
+  .merk-spalte { border-color: #999; break-inside: avoid; }
+}
+
+@media (prefers-reduced-motion: no-preference) { article.prog { animation: auf 0.25s ease-out both; } }
+@keyframes auf { from { transform: translateY(4px); } to { transform: none; } }
+
+/* Einstieg „Flügelsamen“ (ChatGPT, 17.12.2026), Regeln in ChatGPT-Gestaltung/GESTALTUNGSSTANDARD.md */
+.leiste { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 28px; padding-block: 18px; border-bottom: 1px solid var(--line); }
+.leiste .logo { display: block; line-height: 0; } .logo svg { height: 54px; width: auto; display: block; }
+.logo .tinte { fill: var(--ink); } .logo .kupfer { fill: var(--accent); }
+.leiste nav { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; margin-left: auto; font-size: 0.95rem; }
+.leiste nav a, .leiste .merk-oben { font: inherit; color: var(--ink); text-decoration: none; background: none; border: 0; padding: 6px 0; cursor: pointer; }
+.leiste nav a:hover, .leiste .merk-oben:hover { color: var(--accent); }
+.leiste .merk-oben .n { margin-left: 5px; color: var(--accent); font-weight: 600; }
+.leiste .thema { font-size: 0.82rem; }
+@media (max-width: 640px) { .logo svg { height: 46px; } .leiste { padding-block: 14px; } .leiste nav { margin-left: 0; width: 100%; gap: 4px 22px; } .leiste .thema { margin-left: auto; } .leiste .thema button { padding: 4px 5px; } .leiste .thema button[data-thema="auto"] { display: none; } }
+@media (max-width: 860px) { #merk-auf { display: none; } }
+
+.buehne { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: 20px 56px; align-items: center; padding-block: clamp(28px, 5vw, 60px) clamp(32px, 4vw, 52px); }
+.buehne h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(2.35rem, 5vw, 3.5rem); line-height: 1.04; margin: 0; text-wrap: balance; }
+.buehne .lede { margin: 14px 0 0; max-width: 46ch; color: var(--muted); }
+.buehne .lede b { color: var(--ink); font-weight: 600; }
+.samen { display: block; width: 100%; height: auto; }
+.samenfeld { padding: calc(var(--bildrand) * 3); background: var(--bildgrund); border-radius: 12px; }
+.fragen { margin-top: 18px; display: grid; }
+.feld { border-bottom: 1px solid var(--kontur); }
+.feld label { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: center; gap: 12px; min-height: 52px; }
+.feld select { appearance: none; -webkit-appearance: none; border: 0; border-radius: 0; background: transparent; padding: 10px 24px 10px 0; font: inherit; font-weight: 600; color: var(--ink); width: 100%; cursor: pointer; text-overflow: ellipsis;
+  background-image: linear-gradient(45deg, transparent 46%, var(--ink) 46%, var(--ink) 58%, transparent 58%), linear-gradient(135deg, transparent 42%, var(--ink) 42%, var(--ink) 54%, transparent 54%);
+  background-position: right 7px top 52%, right 1px top 52%; background-size: 7px 7px; background-repeat: no-repeat; }
+.feld select option { color: #233958; background: #ffffff; }
+.feld select:focus-visible { outline: none; } .feld:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
+.los { margin-top: 24px; justify-self: start; font: inherit; font-weight: 600; color: var(--knopf-text); background: var(--knopf); border: 0; border-radius: 8px; padding: 13px 28px; cursor: pointer; }
+.los:hover { opacity: 0.9; }
+.unterzeile { margin: 14px 0 0; font-size: 0.8rem; color: var(--muted); }
+.kennzahlen { grid-column: 1 / -1; display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 34px; margin: 8px 0 0; font-size: 0.88rem; color: var(--muted); }
+.kennzahlen span { white-space: nowrap; } .kennzahlen b { font-size: 1.22rem; font-weight: 600; color: var(--ink); margin-right: 7px; font-variant-numeric: tabular-nums; }
+@media (max-width: 860px) {
+  .buehne { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+  .samenfeld { order: -1; max-width: 300px; margin: 0 auto; }
+}
+@media (max-width: 520px) { .feld label { grid-template-columns: 1fr; gap: 0; padding-top: 10px; font-size: 0.88rem; } .feld select { font-size: 1.05rem; padding: 4px 24px 10px 0; } .los { justify-self: stretch; } }
+
+.themen, section.bald { border-top: 1px solid var(--line); padding-block: 40px 44px; }
+.themen h2, .bald h2, .recherche-kopf h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.8rem, 3.4vw, 2.25rem); line-height: 1.1; margin: 0; color: var(--ink); }
+.kacheln { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 30px 16px; margin-top: 28px; }
+@media (max-width: 1000px) { .kacheln { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .kacheln { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 8px; } }
+.kachel { display: grid; justify-items: center; align-content: start; gap: 8px; padding: 8px 4px 10px; border: 0; border-radius: 12px; background: none; color: var(--ink); font: inherit; cursor: pointer; text-align: center; transition: background .2s; }
+.kachel img { width: min(112px, 88%); height: auto; aspect-ratio: 1; padding: var(--bildrand); background: var(--bildgrund); border-radius: 12px; transition: transform .35s ease; }
+.kachel b { font-weight: 600; font-size: 0.92rem; line-height: 1.25; hyphens: manual; overflow-wrap: break-word; }
+.kachel span { font-size: 0.8rem; color: var(--muted); }
+.kachel:hover img { transform: translateY(-3px) rotate(-1.5deg); }
+.kachel[aria-pressed="true"] { background: var(--surface); box-shadow: inset 0 0 0 1px var(--accent); }
+@media (prefers-reduced-motion: reduce) { .kachel img { transition: none; } .kachel:hover img { transform: none; } }
+
+.bald .kopf { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 18px; }
+.bald h2 .n { font-family: var(--font-body); font-size: 1rem; font-weight: 600; color: var(--accent); margin-left: 10px; vertical-align: 0.3em; }
+.bald .kopf p { margin: 0; color: var(--muted); font-size: 0.9rem; flex: 1; }
+.bald .kopf button { font: inherit; font-size: 0.95rem; color: var(--accent); background: none; border: 0; padding: 4px 0; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
+.fristen-reihe { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px 0; margin-top: 24px; }
+.frist-zeile { display: grid; align-content: start; gap: 4px; padding: 2px 24px; border-left: 1px solid var(--line); text-decoration: none; color: var(--ink); }
+@media (min-width: 861px) { .frist-zeile:first-child { border-left: 0; padding-left: 0; } }
+.frist-zeile .name b { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; font-family: var(--font-display); font-weight: 600; font-size: 1.45rem; line-height: 1.15; }
+.frist-zeile .name small { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; margin-top: 4px; color: var(--muted); font-size: 0.8rem; line-height: 1.35; }
+.frist-zeile:hover .name b { color: var(--accent); }
+.frist-zeile .klein { display: none; } .frist-zeile .summe { font-weight: 600; } .frist-zeile .summe.ohne { font-weight: 400; color: var(--muted); }
+.frist-zeile .datum { font-weight: 600; font-variant-numeric: tabular-nums; } .frist-zeile .tage { font-size: 0.88rem; margin-left: 8px; color: var(--muted); }
+.frist-zeile.eil .datum, .frist-zeile.eil .tage { color: var(--stamp); }
+.frist-zeile .passt { display: none; }
+@media (max-width: 860px) { .fristen-reihe { grid-template-columns: 1fr; } .frist-zeile { border-left: 0; border-top: 1px solid var(--line); padding: 16px 0 0; } }
+
+.recherche-kopf { border-top: 1px solid var(--line); padding-top: 40px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
+.recherche-kopf p { margin: 0; color: var(--muted); font-size: 0.9rem; }
+.filter-auf { display: none; }
+@media (max-width: 860px) {
+  .filter-auf { display: inline-flex; font: inherit; font-weight: 600; color: var(--ink); background: var(--surface); border: 1px solid var(--kontur); border-radius: 8px; padding: 10px 18px; cursor: pointer; }
+  form.bogen:not(.offen) { display: none; }
+}
+.ergebnis-kopf h2 .zahl, .frist-zeile .name b, .merk-name h3 { font-variant-numeric: lining-nums; }
+.fuss .merk-btn { margin-left: 14px; padding: 5px 14px; }
+</style>
+
+<div class="wrap">
+  <div class="leiste">
+    <a class="logo" href="./" aria-label="Naturtöpfe, zur Startseite"><svg role="img" aria-label="Naturtöpfe" xmlns="http://www.w3.org/2000/svg" viewBox="8 8 1086 246"><path d="M35.42 229.97C35.17 228.25 35.38 226.45 35.83 226.43C36.38 226.40 39.18 224.10 42.22 221.19C43.53 219.94 45.11 218.47 45.75 217.92C46.39 217.37 47.81 216.10 48.91 215.10C51.70 212.58 59.44 206.13 61.25 204.84C62.79 203.73 65.24 201.90 67.58 200.09C68.95 199.03 69.58 198.59 74.44 195.29C77.16 193.43 78.32 192.70 84.75 188.79C87.76 186.95 94.49 183.00 94.60 183.00C94.63 183.00 95.80 182.38 97.20 181.61C100.47 179.84 104.93 177.65 109.67 175.51C111.73 174.57 114.18 173.44 115.12 172.99C116.06 172.54 116.87 172.17 116.92 172.17C116.98 172.17 118.42 171.52 120.13 170.73C121.85 169.94 123.77 169.07 124.42 168.80C125.58 168.31 131.52 165.89 133.75 164.99C134.39 164.73 135.52 164.26 136.25 163.95C139.25 162.66 141.22 161.81 143.75 160.74C145.22 160.12 146.98 159.35 147.67 159.04C148.84 158.50 150.60 157.73 155.42 155.67C158.47 154.37 159.54 153.88 162.25 152.55C163.62 151.87 165.61 150.94 166.67 150.48C169.24 149.34 175.70 146.10 177.67 144.96C178.54 144.46 180.19 143.54 181.33 142.92C182.48 142.30 183.61 141.65 183.85 141.48C184.09 141.32 184.80 141.10 185.43 141.00C186.78 140.78 189.01 139.84 191.19 138.57C192.05 138.06 193.09 137.51 193.50 137.33C194.79 136.76 196.54 135.81 197.75 135.00C198.39 134.57 199.44 133.91 200.08 133.53C201.65 132.60 202.75 131.90 204.11 130.98C204.74 130.56 205.59 130.07 206.00 129.88C206.63 129.59 210.49 126.90 212.50 125.34C212.82 125.09 213.57 124.55 214.17 124.14C217.70 121.72 228.42 111.77 232.22 107.39C232.79 106.74 234.60 104.71 236.25 102.89C237.90 101.07 239.70 98.96 240.25 98.20C242.13 95.60 242.60 95.08 243.74 94.30C244.65 93.67 244.96 93.53 245.35 93.61C245.65 93.67 246.13 93.58 246.62 93.37C247.51 92.99 251.99 91.60 255.17 90.72C258.35 89.85 264.70 88.34 266.67 88.00C267.26 87.90 268.12 87.70 268.58 87.57C269.04 87.44 270.28 87.22 271.33 87.08C272.39 86.93 274.10 86.67 275.13 86.49C276.30 86.29 278.65 86.10 281.30 85.99C308.57 84.82 319.96 95.52 313.33 116.08C306.77 136.42 283.52 161.39 259.98 173.37C249.84 178.54 242.86 181.57 236.21 183.73C234.95 184.14 233.05 184.77 232.00 185.13C226.51 187.01 224.10 187.67 214.50 189.98C212.62 190.43 209.70 191.03 208.00 191.32C206.30 191.62 203.94 192.03 202.75 192.25C199.33 192.88 196.57 193.29 192.08 193.83C189.79 194.11 186.52 194.51 184.82 194.73C181.62 195.15 179.23 195.37 170.01 196.10C167.03 196.33 164.55 196.55 164.50 196.58C164.45 196.62 162.12 196.80 159.33 196.99C156.53 197.18 153.99 197.37 153.67 197.42C153.35 197.46 151.40 197.65 149.33 197.84C147.27 198.02 145.17 198.25 144.67 198.33C144.16 198.42 142.31 198.61 140.54 198.75C138.78 198.89 136.49 199.12 135.46 199.26C134.43 199.40 132.61 199.62 131.43 199.75C127.92 200.13 118.97 201.62 106.42 203.90C100.33 205.00 91.17 207.31 83.83 209.58C83.15 209.79 81.80 210.20 80.83 210.49C78.18 211.30 71.92 213.40 70.42 214.00C69.68 214.29 68.48 214.74 67.75 215.00C67.02 215.26 65.82 215.71 65.08 216.00C64.35 216.29 63.19 216.74 62.50 217.00C59.86 218.00 57.11 219.20 53.53 220.91C51.48 221.88 48.49 223.24 46.89 223.93C44.03 225.15 42.93 225.70 41.25 226.73C39.30 227.92 36.66 229.68 36.11 230.16C35.52 230.68 35.52 230.68 35.42 229.97ZM52.59 217.63C53.41 217.21 54.27 216.82 54.50 216.75C54.73 216.68 56.00 216.10 57.33 215.46C60.21 214.08 65.88 211.47 66.58 211.21C67.68 210.80 72.78 208.81 73.17 208.64C74.94 207.87 79.52 206.38 85.08 204.77C86.18 204.45 87.76 203.99 88.58 203.75C90.10 203.30 96.03 201.81 103.08 200.11C108.60 198.78 113.40 197.84 119.57 196.91C121.03 196.68 122.34 196.47 122.49 196.42C122.63 196.38 123.46 196.26 124.33 196.16C125.82 196.00 129.20 195.56 136.50 194.58C138.20 194.35 140.82 194.05 142.33 193.91C143.85 193.78 146.06 193.55 147.25 193.42C153.13 192.74 159.41 192.15 162.33 191.99C164.12 191.89 166.86 191.71 168.42 191.58C173.92 191.11 176.91 190.83 177.16 190.75C177.30 190.71 179.29 190.48 181.58 190.25C183.88 190.01 186.42 189.72 187.25 189.59C188.08 189.46 189.80 189.23 191.08 189.08C192.37 188.94 194.05 188.71 194.83 188.58C195.61 188.45 196.92 188.27 197.75 188.17C199.42 187.97 203.90 187.19 206.83 186.58C207.89 186.36 209.05 186.14 209.42 186.08C211.59 185.72 218.13 184.21 220.92 183.42C221.65 183.21 223.30 182.76 224.58 182.42C231.25 180.65 237.67 178.39 247.25 174.42C250.62 173.03 255.55 170.59 258.17 169.01C260.23 167.77 261.74 166.90 263.60 165.86C274.62 159.75 289.30 147.35 297.20 137.48C304.05 128.91 306.61 124.77 310.05 116.67C320.37 92.40 299.01 82.59 257.42 92.49C256.32 92.75 254.22 93.24 252.75 93.58C250.14 94.19 244.60 95.75 243.22 96.26C242.51 96.52 241.88 97.21 239.91 99.83C237.25 103.39 233.88 107.27 229.84 111.42C228.14 113.16 225.81 115.59 224.67 116.82C221.74 119.97 211.22 129.06 207.44 131.71C206.63 132.28 204.24 133.99 202.13 135.51C200.03 137.04 197.35 138.85 196.19 139.55C186.72 145.28 185.61 145.93 182.58 147.58C175.16 151.61 170.59 153.95 164.75 156.71C158.56 159.65 156.70 160.50 154.54 161.41C153.37 161.90 151.63 162.63 150.67 163.05C148.09 164.16 141.69 166.86 139.58 167.73C138.58 168.14 137.15 168.75 136.42 169.09C134.68 169.89 133.29 170.48 130.33 171.66C126.02 173.39 118.90 176.36 116.17 177.58C115.66 177.81 114.46 178.32 113.50 178.73C111.61 179.52 107.69 181.31 107.42 181.50C107.14 181.70 103.38 183.64 97.81 186.47C91.07 189.89 86.62 192.36 82.58 194.91C77.40 198.18 67.91 204.68 62.25 208.84C61.24 209.58 59.68 210.68 58.78 211.29C57.09 212.44 51.39 216.92 50.30 217.96C49.13 219.08 49.90 218.97 52.59 217.63Z" class="kupfer" fill-rule="evenodd"/><path d="M18.33 248.27C7.27 245.83 17.21 222.00 29.46 221.59C31.22 221.53 31.24 221.51 32.70 218.58C33.35 217.30 35.47 213.33 37.42 209.75C41.26 202.70 43.76 197.90 48.23 189.00C49.82 185.84 51.68 182.23 52.37 180.98C53.07 179.74 54.25 177.52 55.00 176.07C57.14 171.93 59.58 167.34 61.22 164.34C62.04 162.83 63.63 159.83 64.75 157.67C65.87 155.51 67.55 152.47 68.50 150.92C69.44 149.36 70.84 147.00 71.59 145.67C72.35 144.34 73.74 142.01 74.68 140.50C75.62 138.99 77.03 136.70 77.82 135.42C81.28 129.73 89.22 118.17 93.56 112.50C94.57 111.17 95.97 109.33 96.65 108.42C98.71 105.66 100.81 103.02 102.42 101.17C103.25 100.20 104.75 98.44 105.76 97.25C106.76 96.06 108.52 94.08 109.67 92.85C110.81 91.61 112.55 89.70 113.52 88.59C115.48 86.38 123.55 78.33 125.92 76.25C126.74 75.52 128.47 73.91 129.75 72.67C131.03 71.43 132.98 69.67 134.08 68.75C135.18 67.84 137.44 65.97 139.10 64.59C145.72 59.08 153.44 53.13 158.67 49.48C164.45 45.44 173.07 39.83 177.17 37.44C182.36 34.41 185.99 32.33 187.25 31.66C199.04 25.45 206.05 22.20 213.50 19.50C214.55 19.12 215.90 18.63 216.50 18.42C230.69 13.24 246.46 11.26 255.42 13.51C266.87 16.40 271.66 22.42 271.67 33.95C271.67 40.64 270.35 46.16 266.58 55.25C265.97 56.72 265.11 58.82 264.66 59.92C262.87 64.33 257.74 73.93 253.84 80.17C252.06 83.02 247.74 89.46 246.58 91.00C245.92 91.87 245.28 92.79 245.15 93.04C245.02 93.28 244.39 93.85 243.76 94.29C242.60 95.08 242.14 95.60 240.25 98.20C239.70 98.96 237.90 101.07 236.25 102.89C234.60 104.71 232.79 106.74 232.22 107.39C228.42 111.77 217.70 121.72 214.17 124.14C213.57 124.55 212.82 125.09 212.50 125.34C210.49 126.90 206.63 129.59 206.00 129.88C205.59 130.07 204.74 130.56 204.11 130.98C202.75 131.90 201.65 132.60 200.08 133.53C199.44 133.91 198.39 134.57 197.75 135.00C196.44 135.87 194.71 136.82 193.83 137.16C193.51 137.29 192.63 137.76 191.87 138.21C189.14 139.83 186.93 140.75 185.01 141.08C184.17 141.22 184.15 141.23 190.64 137.17C196.36 133.59 198.05 132.45 203.50 128.53C208.60 124.85 211.38 122.75 213.13 121.26C214.11 120.43 215.33 119.41 215.83 119.00C225.79 110.86 236.58 99.13 244.42 87.92C244.87 87.27 245.94 85.79 246.80 84.61C248.41 82.40 252.67 75.76 254.71 72.27C255.73 70.52 256.44 69.20 258.17 65.83C259.44 63.38 262.55 57.03 262.91 56.20C263.12 55.68 263.57 54.63 263.90 53.86C265.40 50.39 267.54 42.47 267.92 39.00C267.97 38.50 268.14 37.34 268.28 36.44C270.59 22.01 259.05 13.98 240.75 17.27C240.02 17.40 238.29 17.69 236.92 17.92C234.25 18.37 231.67 18.95 227.33 20.08C225.03 20.68 220.51 22.20 217.92 23.25C217.09 23.58 216.04 24.00 215.58 24.17C215.12 24.33 214.11 24.75 213.33 25.08C212.55 25.42 211.47 25.87 210.92 26.08C205.57 28.15 191.37 35.42 184.95 39.37C183.77 40.09 181.49 41.47 179.87 42.45C160.77 53.93 135.83 73.47 122.50 87.41C121.45 88.52 119.27 90.77 117.66 92.42C116.06 94.07 114.10 96.17 113.31 97.08C112.51 98.00 110.88 99.88 109.67 101.25C106.78 104.54 100.54 112.24 98.67 114.83C98.17 115.52 97.04 117.06 96.16 118.25C92.80 122.79 87.37 130.49 86.25 132.30C85.61 133.33 84.33 135.31 83.42 136.69C81.28 139.91 80.42 141.27 78.87 143.83C78.18 144.98 76.98 146.93 76.20 148.17C75.41 149.40 73.86 152.07 72.75 154.08C71.63 156.10 70.19 158.65 69.55 159.75C67.40 163.44 65.89 166.22 63.45 170.92C61.12 175.43 60.67 176.25 59.19 178.75C58.81 179.39 57.72 181.45 56.77 183.33C55.82 185.21 54.54 187.61 53.93 188.67C53.32 189.72 51.95 192.31 50.89 194.42C49.83 196.53 48.79 198.55 48.58 198.92C48.37 199.28 47.32 201.16 46.25 203.08C45.17 205.01 43.60 207.75 42.75 209.17C41.90 210.59 40.68 212.65 40.04 213.75C38.88 215.73 36.99 218.45 34.91 221.14C33.68 222.72 33.64 222.96 34.36 224.09C37.52 229.06 33.59 240.30 26.79 245.74C23.84 248.11 21.19 248.90 18.33 248.27Z" class="tinte" fill-rule="evenodd"/><g transform="translate(365 47)"><path d="M533.44 187.17C527.97 187.08 527.97 187.08 527.65 186.69C526.93 185.80 527.70 184.50 528.95 184.50C533.49 184.49 537.17 182.42 537.81 179.50C538.50 176.34 538.51 176.00 538.46 131.17C538.41 83.11 538.51 86.66 537.16 83.98C535.17 80.03 532.89 79.58 526.67 81.91C524.38 82.76 523.56 82.58 523.25 81.15C522.91 79.62 523.57 79.06 528.39 76.85C529.96 76.12 532.38 74.97 533.75 74.28C545.81 68.26 545.12 68.52 546.44 69.48C548.50 70.97 550.83 76.72 550.83 80.30C550.83 80.74 551.09 81.17 551.35 81.17C551.42 81.17 552.22 80.43 553.14 79.52C560.68 72.07 566.18 69.45 575.67 68.74C586.03 67.98 596.14 73.89 601.16 83.66C601.94 85.19 604.00 90.41 604.00 90.88C604.00 90.99 604.22 91.96 604.49 93.03C608.03 107.00 602.59 124.80 592.36 132.80C586.57 137.32 582.25 139.36 576.61 140.25C575.71 140.39 574.64 140.58 574.24 140.67C568.91 141.86 557.73 140.69 553.30 138.48C552.30 137.98 551.34 137.85 551.33 138.21C551.22 145.02 551.35 175.59 551.50 176.67C552.36 182.91 553.89 183.99 562.66 184.54C566.15 184.76 566.40 184.85 566.30 185.95C566.19 187.21 567.04 187.14 552.17 187.20C544.88 187.23 536.45 187.21 533.44 187.17ZM477.33 140.98C457.37 139.13 443.34 118.69 447.61 97.67C450.46 83.61 461.76 72.21 475.42 69.60C496.69 65.55 514.58 76.74 518.28 96.42C520.88 110.26 517.56 121.35 507.89 131.11C500.26 138.80 489.93 142.14 477.33 140.98ZM694.02 140.98C670.15 138.86 657.79 113.33 669.15 89.58C670.78 86.17 673.09 83.09 676.83 79.33C693.06 63.06 721.34 65.93 724.00 84.13C724.33 86.34 724.16 91.05 723.72 92.03C723.15 93.27 724.80 93.18 701.53 93.23C685.90 93.27 680.32 93.33 680.05 93.47C678.85 94.11 678.60 104.18 679.66 109.33C681.73 119.37 686.24 125.95 693.41 129.42C703.07 134.08 710.71 133.78 721.46 128.32C724.34 126.86 725.07 126.88 725.07 128.42C725.07 129.92 718.01 135.69 713.38 138.00C708.37 140.48 701.06 141.61 694.02 140.98ZM418.25 140.84C411.00 139.90 406.28 136.49 404.52 130.94C403.51 127.77 403.49 127.12 403.54 102.83C403.59 75.82 404.35 78.78 397.11 77.82C395.24 77.58 394.87 77.29 394.69 75.99C394.42 73.98 394.49 73.92 398.08 73.16C405.65 71.55 409.40 68.18 411.76 60.85C412.43 58.79 413.51 57.97 415.17 58.25C416.45 58.47 416.41 58.26 416.45 65.29C416.46 69.42 416.53 71.60 416.65 71.72C416.99 72.06 425.06 71.81 429.42 71.33C434.89 70.72 440.19 70.94 440.51 71.79C440.72 72.34 440.71 78.10 440.49 78.88C440.15 80.12 438.34 80.31 433.58 79.60C429.24 78.96 417.31 78.79 416.73 79.36C416.30 79.79 416.15 116.54 416.57 120.75C417.16 126.80 418.06 128.91 420.84 130.76C425.60 133.92 433.19 133.83 439.65 130.54C441.87 129.41 443.55 130.03 442.90 131.73C442.74 132.15 439.15 134.73 436.08 136.63C431.06 139.75 423.51 141.53 418.25 140.84ZM112.55 140.56C112.25 140.42 111.80 140.02 111.55 139.69C111.30 139.36 109.67 137.43 107.94 135.42C106.22 133.40 104.08 130.85 103.20 129.75C101.45 127.56 100.10 125.97 98.64 124.38C98.11 123.81 96.54 121.97 95.14 120.30C91.98 116.50 87.02 110.71 85.34 108.83C83.73 107.05 79.73 102.37 76.92 99.00C74.79 96.44 72.65 93.98 69.75 90.77C67.84 88.66 65.29 85.72 63.49 83.57C59.24 78.50 54.29 72.84 50.85 69.15C48.83 66.98 47.32 65.23 42.57 59.56C41.73 58.56 39.97 56.59 38.65 55.17C37.33 53.74 35.96 52.22 35.61 51.78C34.30 50.16 34.41 47.30 34.47 82.67C34.49 100.04 34.55 114.55 34.59 114.92C34.64 115.28 34.82 117.91 35.00 120.75C35.70 131.81 37.76 134.61 46.25 136.07C49.18 136.57 50.32 137.75 48.89 138.79C48.33 139.20 14.54 139.00 14.24 138.59C13.89 138.12 13.94 137.06 14.32 136.68C14.67 136.33 14.89 136.28 17.42 135.99C24.18 135.23 26.99 131.99 28.17 123.61C28.96 117.96 29.13 109.22 29.18 71.25C29.22 43.37 29.27 45.03 28.22 43.19C25.39 38.27 22.60 36.14 17.21 34.75C15.95 34.42 14.78 34.12 14.61 34.06C14.21 33.94 13.84 33.04 13.95 32.47C14.14 31.46 13.85 31.49 22.34 31.67C28.00 31.80 31.15 31.79 34.04 31.65C40.22 31.35 39.51 31.07 42.51 35.02C43.59 36.46 45.14 38.44 45.95 39.43C49.70 44.01 55.93 51.42 58.76 54.67C60.48 56.64 62.64 59.15 63.56 60.25C66.85 64.18 69.78 67.59 71.42 69.42C72.33 70.44 73.65 71.91 74.33 72.67C75.02 73.44 76.06 74.63 76.65 75.32C77.24 76.02 78.25 77.18 78.91 77.92C79.57 78.65 81.40 80.79 82.97 82.67C84.55 84.55 87.53 88.00 89.60 90.33C91.67 92.67 94.46 95.90 95.80 97.50C97.14 99.10 98.95 101.24 99.83 102.25C101.49 104.15 104.18 107.34 105.58 109.08C110.44 115.10 110.24 115.18 110.22 107.33C110.00 36.04 109.99 35.98 98.43 34.26C96.47 33.97 96.09 33.71 96.09 32.65C96.09 31.46 96.47 31.30 98.99 31.41C105.12 31.67 114.42 31.67 121.30 31.41C129.38 31.11 129.21 31.09 129.42 32.23C129.65 33.46 129.09 33.96 127.23 34.17C119.41 35.09 116.56 39.10 116.00 50.00C115.91 51.79 115.76 54.41 115.67 55.83C115.49 58.61 115.36 84.76 115.34 118.88C115.33 140.02 115.33 140.02 114.92 140.42C114.43 140.91 113.38 140.97 112.55 140.56ZM148.38 140.67C138.54 139.55 133.22 131.91 135.91 122.75C137.33 117.93 143.79 113.66 155.33 109.91C160.53 108.22 161.92 107.74 163.92 106.91C165.94 106.07 167.17 105.59 169.40 104.75C171.81 103.84 171.59 104.70 171.54 96.20C171.50 89.37 171.43 87.81 170.98 83.83C170.05 75.44 162.62 71.14 155.68 74.97C152.41 76.78 151.36 78.74 150.92 83.87C150.47 89.16 149.75 90.51 146.45 92.29C139.71 95.93 133.98 92.81 135.64 86.42C136.70 82.35 140.04 78.92 146.22 75.52C165.79 64.77 179.98 67.08 184.02 81.67C184.18 82.24 184.25 87.70 184.32 104.83C184.42 127.25 184.42 127.25 184.92 128.59C186.34 132.34 189.27 133.19 194.52 131.38C196.00 130.86 196.65 130.99 197.01 131.86C197.51 133.05 197.04 133.38 191.50 135.73C190.54 136.13 189.08 136.78 188.26 137.16C183.26 139.47 179.31 140.64 177.58 140.32C175.32 139.89 172.76 136.43 172.00 132.75C171.71 131.36 171.64 131.38 167.86 133.90C160.33 138.95 153.66 141.27 148.38 140.67ZM222.50 140.73C214.48 139.31 211.01 136.08 209.08 128.25C209.01 127.98 208.94 117.14 208.93 104.17C208.90 77.78 209.00 79.97 207.71 79.08C206.84 78.49 205.78 78.22 203.08 77.91C199.93 77.56 199.68 77.33 199.87 75.08C199.98 73.72 200.16 73.60 202.86 73.08C210.41 71.63 214.39 68.17 217.18 60.63C217.97 58.49 218.34 58.17 220.02 58.17C221.75 58.17 221.71 58.03 221.68 65.21C221.64 72.84 221.24 72.09 225.29 71.92C226.83 71.86 229.02 71.70 230.17 71.57C234.11 71.13 238.90 70.93 241.89 71.10C245.60 71.31 245.33 70.99 245.33 75.31C245.33 80.11 245.45 80.00 240.70 79.60C233.48 78.99 222.45 78.81 221.97 79.30C221.65 79.61 221.66 119.21 221.97 122.50C222.49 127.98 224.50 130.80 229.00 132.35C230.84 132.99 235.62 133.13 237.75 132.61C238.30 132.48 239.46 132.21 240.33 132.01C242.04 131.63 243.40 131.14 245.28 130.22C246.73 129.51 247.49 129.61 247.95 130.58C248.41 131.54 248.21 131.80 245.55 133.67C239.23 138.12 236.83 139.28 231.90 140.28C229.83 140.70 223.92 140.98 222.50 140.73ZM276.92 140.73C268.38 139.43 263.88 135.91 261.37 128.58C260.16 125.06 260.15 124.82 260.06 104.83C260.02 94.60 259.92 86.42 259.82 85.75C259.27 81.79 255.79 79.68 251.61 80.76C249.84 81.22 248.82 80.60 249.18 79.27C249.48 78.21 249.94 77.95 257.33 74.83C262.88 72.49 263.51 72.21 266.62 70.80C270.06 69.24 270.60 69.18 271.76 70.19C273.17 71.44 273.05 69.18 273.07 94.50C273.09 118.47 273.08 117.96 273.94 121.17C276.31 129.94 284.63 133.11 294.91 129.15C298.33 127.83 302.96 124.73 304.11 122.99C304.71 122.08 304.74 88.78 304.14 86.00C303.23 81.75 300.73 80.04 296.66 80.89C292.64 81.73 292.38 78.76 296.33 77.26C299.81 75.94 304.73 73.84 308.08 72.25C314.30 69.29 315.01 69.09 316.17 69.88C317.55 70.82 317.41 67.78 317.51 97.97C317.60 127.63 317.54 125.96 318.67 128.18C320.10 130.98 323.59 131.74 327.38 130.07C329.41 129.18 330.41 129.42 330.41 130.79C330.41 131.80 329.80 132.26 327.17 133.25C326.85 133.38 325.95 133.75 325.17 134.09C324.39 134.42 323.34 134.87 322.83 135.08C321.89 135.47 316.36 138.10 315.33 138.65C313.12 139.84 310.16 140.74 309.30 140.49C307.30 139.92 305.35 135.12 305.07 130.08C304.89 126.76 305.35 126.62 299.25 131.83C291.55 138.40 283.29 141.70 276.92 140.73ZM630.19 139.00C611.54 138.91 613.00 139.01 613.00 137.81C613.00 136.54 613.47 136.26 616.00 135.99C621.35 135.43 623.36 134.15 624.17 130.80C624.57 129.12 624.71 81.32 624.32 80.20C624.03 79.38 623.73 79.33 619.03 79.33C614.53 79.33 613.68 79.23 613.25 78.62C612.02 76.86 614.98 74.37 620.83 72.26C624.54 70.92 624.33 71.15 624.33 68.34C624.31 39.83 630.76 23.77 645.33 16.03C661.98 7.20 688.09 13.30 682.45 24.71C679.43 30.83 673.02 29.89 667.89 22.58C664.50 17.77 661.59 16.01 656.97 16.00C647.00 15.98 639.37 29.07 638.16 48.25C638.06 49.81 637.91 51.72 637.81 52.50C637.40 56.00 637.43 71.26 637.85 71.56C638.41 71.95 642.34 71.92 645.50 71.51C653.99 70.40 659.86 70.47 660.51 71.69C660.80 72.22 660.72 78.71 660.43 79.42C659.82 80.87 658.62 80.91 652.17 79.63C649.70 79.15 638.58 78.97 637.91 79.40C637.47 79.70 637.24 125.87 637.67 128.67C638.54 134.32 640.48 135.44 650.51 136.06C652.05 136.15 652.67 136.64 652.67 137.77C652.67 138.92 652.04 139.15 649.08 139.12C647.89 139.10 639.39 139.05 630.19 139.00ZM336.37 138.74C335.33 138.01 336.13 136.62 337.71 136.42C343.73 135.64 346.32 133.64 346.83 129.38C347.12 126.95 346.93 87.24 346.62 86.16C345.05 80.65 342.64 79.55 336.61 81.60C334.59 82.29 333.73 82.05 333.34 80.67C332.97 79.41 333.49 78.93 336.83 77.41C339.46 76.22 343.84 74.09 347.92 72.03C354.36 68.77 354.32 68.78 355.42 69.52C356.90 70.53 357.90 72.97 358.85 77.92C358.94 78.38 359.08 79.56 359.16 80.56C359.38 83.33 359.29 83.36 362.12 79.75C369.74 70.03 378.13 66.62 385.00 70.46C392.18 74.46 390.42 85.08 382.58 85.08C380.21 85.08 379.08 84.53 376.69 82.17C373.01 78.54 370.28 77.88 367.00 79.83C364.18 81.50 360.39 86.79 359.97 89.64C359.69 91.58 359.77 128.32 360.06 129.83C360.92 134.26 363.37 135.54 372.32 136.26C374.32 136.42 375.25 137.60 374.15 138.60C373.65 139.05 337.01 139.19 336.37 138.74ZM489.75 136.91C495.27 135.76 499.49 131.18 501.93 123.68C504.55 115.67 504.71 103.62 502.32 95.43C502.05 94.53 501.83 93.72 501.83 93.64C501.83 92.87 499.06 86.85 497.63 84.51C491.74 74.89 482.38 70.69 473.81 73.84C456.20 80.30 458.55 123.89 477.11 134.86C480.94 137.12 485.33 137.84 489.75 136.91ZM572.74 136.49C584.08 134.85 590.74 124.50 590.75 108.50C590.75 103.07 590.77 103.37 589.91 98.00C587.65 84.00 574.24 74.88 561.83 78.89C558.19 80.06 552.88 83.95 551.53 86.42C550.99 87.41 551.16 123.81 551.71 125.03C554.01 130.11 560.27 134.55 567.25 136.06C570.22 136.70 570.91 136.76 572.74 136.49ZM161.03 133.09C164.55 132.56 171.01 129.39 171.48 127.97C171.74 127.19 171.58 108.72 171.32 108.40C170.98 107.99 169.03 108.46 165.50 109.77C164.90 110.00 163.89 110.37 163.25 110.61C155.03 113.67 150.85 117.15 149.93 121.70C148.45 129.01 153.52 134.22 161.03 133.09ZM698.25 89.17C710.15 88.86 709.24 89.05 709.42 86.89C710.58 72.97 693.67 67.86 684.79 79.44C682.44 82.51 680.13 87.81 680.65 88.94C680.86 89.40 686.42 89.47 698.25 89.17ZM494.94 55.74C485.47 53.44 487.10 38.97 496.83 38.96C502.30 38.96 506.44 44.16 505.16 49.42C504.09 53.78 499.24 56.78 494.94 55.74ZM465.15 55.27C455.93 52.54 458.48 38.62 468.12 39.03C476.21 39.37 479.02 50.11 472.16 54.50C470.27 55.71 467.62 56.01 465.15 55.27Z" class="tinte" fill-rule="evenodd"/></g></svg></a>
+    <nav aria-label="Bereiche">
+      <a href="#entdecken">Themen</a>
+      <a href="#bald">Bald fällig</a>
+      <button type="button" class="merk-oben" id="merk-oben">Merkliste<span class="n" id="merk-oben-zahl"></span></button>
+      <span class="thema" role="group" aria-label="Darstellung">
+        <button type="button" data-thema="auto" aria-pressed="false">Auto</button>
+        <button type="button" data-thema="light" aria-pressed="true">Hell</button>
+        <button type="button" data-thema="dark" aria-pressed="false">Dunkel</button>
+      </span>
+    </nav>
+  </div>
+
+  <header class="buehne" aria-labelledby="start-titel">
+    <div>
+      <h1 id="start-titel">Förderung für Dein Umweltprojekt</h1>
+      <p class="lede">In drei Schritten zu passenden Programmen von EU, Bund, Ländern, Stiftungen und Fonds. <b>Kostenlos und ohne Anmeldung.</b></p>
+      <div class="fragen">
+        <div class="feld"><label for="s-wer">Wer stellt den Antrag?<select id="s-wer"><option value="">Bitte wählen</option></select></label></div>
+        <div class="feld"><label for="s-land">In welchem Bundesland?<select id="s-land"><option value="">Bitte wählen</option></select></label></div>
+        <div class="feld"><label for="s-thema">Welches Thema?<select id="s-thema"><option value="">Bitte wählen</option></select></label></div>
+        <button type="button" class="los" id="s-los">Programme finden</button>
+      </div>
+      <p class="unterzeile">Deine Angaben bleiben in Deinem Browser. <a href="#recherche">Alle Filter</a></p>
+    </div>
+    <div class="samenfeld"><img class="samen" src="assets/bilder/ahornsamen.webp" width="1284" height="786" alt="" fetchpriority="high"></div>
+    <p class="kennzahlen">
+      <span><b id="z-programme">–</b>Programme erfasst</span>
+      <span><b id="z-laufend">–</b>mit laufender Ausschreibung</span>
+      <span><b id="z-fristen">–</b>Fristen in 30 Tagen</span>
+      <span><b id="z-geber">–</b>Fördergeber</span>
+      <span id="stand">Stand –</span>
+    </p>
+  </header>
+
+  <section class="themen" aria-labelledby="entdecken">
+    <h2 id="entdecken">Themen entdecken</h2>
+    <div class="kacheln" id="kacheln"></div>
+  </section>
+
+  <section class="bald" id="bald" aria-labelledby="bald-titel" hidden></section>
+
+  <div class="recherche-kopf" id="recherche">
+    <h2>Alle Programme durchsuchen</h2>
+    <p>Mit allen Filtern, Sortierung und Merkliste. Ein Projekt von Björn Rodday · <a href="https://www.instagram.com/bjoern_rodday/" target="_blank" rel="noopener">@bjoern_rodday</a> · <a href="https://apps.rodday.de/" target="_blank" rel="noopener">Meine Apps</a></p>
+    <button type="button" class="filter-auf" id="filter-auf" aria-expanded="false" aria-controls="bogen">Weitere Filter</button>
+  </div>
+
+  <div class="grid">
+    <form class="bogen" id="bogen" autocomplete="off">
+      <div class="bogen-kopf">
+        <h2>Dein Vorhaben</h2>
+        <button type="button" class="link" id="leeren">Alles zurücksetzen</button>
+      </div>
+
+      <fieldset>
+        <legend><span class="nr">1</span> In welchem Bundesland?</legend>
+        <select id="land" aria-label="Bundesland">
+          <option value="">Bundesland wählen</option>
+        </select>
+        <select id="region" aria-label="Region" hidden>
+          <option value="">Alle Regionen des Landes</option>
+        </select>
+        <p class="hilfe">Gemeint ist der Sitz der Person oder Einrichtung, die den Antrag stellt. Bei regionalen Programmen zählt oft auch, wo das Vorhaben stattfindet; das steht dann unter „Bitte prüfen“.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="nr">2</span> Wer stellt den Antrag?</legend>
+        <div class="chips" id="wer"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="nr">3</span> Thema <span class="opt">(mehrere möglich)</span></legend>
+        <div class="chips" id="themen"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="nr">4</span> Was ist geplant?</legend>
+        <div class="chips" id="arten"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="nr">5</span> Schwerpunkte <span class="opt">(optional)</span></legend>
+        <div class="chips" id="schwerpunkte"></div>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="nr">6</span> Benötigte Fördersumme</legend>
+        <select id="budget" aria-label="Benötigte Fördersumme">
+          <option value="">egal</option>
+          <option value="0-5000">bis 5.000 €</option>
+          <option value="5000-25000">5.000 bis 25.000 €</option>
+          <option value="25000-100000">25.000 bis 100.000 €</option>
+          <option value="100000-">mehr als 100.000 €</option>
+        </select>
+        <p class="hilfe">Gemeint ist der Zuschuss, nicht das Gesamtbudget. Der Filter kann nur Programme berücksichtigen, die eine Fördersumme veröffentlichen; die übrigen lassen sich über der Ergebnisliste einblenden.</p>
+      </fieldset>
+
+      <fieldset>
+        <legend><span class="nr">7</span> Stichworte <span class="opt">(optional)</span></legend>
+        <input type="search" id="worte" placeholder="z. B. Streuobst, Schulgarten, Solar, Moor">
+        <p class="hilfe">Einzelne Begriffe statt ganzer Sätze. Gesucht wird auch nach verwandten Wörtern, etwa bei „Biene“ nach Insekten und Artenvielfalt. Es reicht, wenn eines der Stichworte passt.</p>
+      </fieldset>
+
+      <label class="schalter" for="merken"><input type="checkbox" id="merken"> Auswahl in diesem Browser merken</label>
+    </form>
+
+    <section aria-labelledby="treffer-titel" id="ergebnisse">
+      <div class="ergebnis-kopf">
+        <div class="zeile">
+          <h2 id="treffer-titel"><span class="zahl" id="anzahl">0</span> <span id="treffer-text">Programme</span></h2>
+          <div class="kopf-rechts">
+          <button type="button" class="merk-auf" id="merk-auf" hidden>Merkliste<span class="n" id="merk-zahl">0</span></button>
+          <label class="sort" for="sortierung">Sortieren
+            <select id="sortierung">
+              <option value="passung">nach Passung</option>
+              <option value="frist">nach nächster Frist</option>
+              <option value="summe">nach Höchstsumme</option>
+            </select>
+          </label>
+          </div>
+        </div>
+        <div class="zeile">
+          <div class="ebenen" id="ebenen" role="group" aria-label="Nach Ebene filtern"></div>
+          <label class="schalter" for="ruhende"><input type="checkbox" id="ruhende"> auch Programme ohne laufende Ausschreibung</label>
+        </div>
+      </div>
+      <p class="erfasst" id="erfasst"></p>
+      <div class="summen-hinweis" id="summen-hinweis" hidden></div>
+      <div class="liste" id="liste" aria-live="polite"></div>
+    </section>
+  </div>
+
+  
+<nav class="stoebern" aria-labelledby="stoebern-titel">
+<style>
+.stoebern { margin: 64px 0 0; padding: 40px 0 0; border-top: 1px solid var(--line); }
+.stoebern h2 { color: var(--slate); font-family: var(--font-display); font-weight: 600; font-size: 2.1rem; line-height: 1.1; margin: 0 0 4px; }
+.stoebern > p { color: var(--muted); margin: 0 0 18px; }
+.stoebern .spalten { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.stoebern h3 { font-family: var(--font-mono); font-size: .95rem; color: var(--muted); font-weight: 600; margin: 0 0 8px; }
+.stoebern ul { list-style: none; padding: 0; margin: 0; columns: 2; column-gap: 16px; font-size: .92rem; line-height: 1.9; }
+.stoebern ul.eine { columns: 1; }
+.stoebern li span { color: var(--muted); font-family: var(--font-mono); font-size: .84rem; }
+.stoebern a { color: var(--ink); text-decoration-color: var(--line); text-underline-offset: 3px; }
+.stoebern a:hover { color: var(--accent); }
+</style>
+<h2 id="stoebern-titel">Stöbern</h2>
+<p>Alle Programme nach Bundesland, Thema und Fördergeber, dazu die <a href="fristen.html">nächsten Antragsfristen</a>.</p>
+<div class="spalten">
+<div><h3>Bundesländer</h3><ul><li><a href="land/baden-wuerttemberg.html">Baden-Württemberg</a> <span>9</span></li><li><a href="land/bayern.html">Bayern</a> <span>8</span></li><li><a href="land/berlin.html">Berlin</a> <span>7</span></li><li><a href="land/brandenburg.html">Brandenburg</a> <span>9</span></li><li><a href="land/bremen.html">Bremen</a> <span>5</span></li><li><a href="land/hamburg.html">Hamburg</a> <span>6</span></li><li><a href="land/hessen.html">Hessen</a> <span>7</span></li><li><a href="land/mecklenburg-vorpommern.html">Mecklenburg-Vorpommern</a> <span>7</span></li><li><a href="land/niedersachsen.html">Niedersachsen</a> <span>5</span></li><li><a href="land/nordrhein-westfalen.html">Nordrhein-Westfalen</a> <span>11</span></li><li><a href="land/rheinland-pfalz.html">Rheinland-Pfalz</a> <span>7</span></li><li><a href="land/saarland.html">Saarland</a> <span>5</span></li><li><a href="land/sachsen.html">Sachsen</a> <span>8</span></li><li><a href="land/sachsen-anhalt.html">Sachsen-Anhalt</a> <span>6</span></li><li><a href="land/schleswig-holstein.html">Schleswig-Holstein</a> <span>9</span></li><li><a href="land/thueringen.html">Thüringen</a> <span>7</span></li></ul></div>
+<div><h3>Themen</h3><ul><li><a href="thema/bne.html">BNE und Umweltbildung</a></li><li><a href="thema/natur-artenvielfalt.html">Natur und Artenvielfalt</a></li><li><a href="thema/klimaschutz.html">Klimaschutz</a></li><li><a href="thema/klimaanpassung-stadtgruen.html">Klimaanpassung und Stadtgrün</a></li><li><a href="thema/energie-gebaeude.html">Energie und Gebäude</a></li><li><a href="thema/wasser-meere.html">Wasser und Meere</a></li><li><a href="thema/wald.html">Wald</a></li><li><a href="thema/landwirtschaft-ernaehrung.html">Landwirtschaft und Ernährung</a></li><li><a href="thema/kreislauf-konsum.html">Kreislauf und Konsum</a></li><li><a href="thema/mobilitaet.html">Mobilität</a></li><li><a href="thema/eine-welt.html">Eine Welt</a></li><li><a href="thema/themenuebergreifend.html">Themenübergreifend</a></li></ul></div>
+<div><h3>Fördergeber</h3><ul class="eine"><li><a href="foerderer/bund.html">Förderung des Bundes</a></li><li><a href="foerderer/eu.html">EU-Förderung</a></li><li><a href="foerderer/stiftungen.html">Stiftungen und Fonds</a></li><li><a href="fristen.html">Nächste Fristen</a></li></ul></div>
+</div>
+</nav>
+
+  <footer class="seite">
+    <p>Naturtöpfe ist ein unverbindlicher Service. Für Richtigkeit, Vollständigkeit und Aktualität der Angaben wird keine Gewähr übernommen. Maßgeblich sind allein die Ausschreibungen und Richtlinien der Fördergeber, auf die jeder Eintrag verlinkt. Bitte prüfe Fristen, Fördersummen und Antragsberechtigung dort, bevor Du einen Antrag schreibst.</p>
+    <p>Förderung von Städten, Gemeinden und Landkreisen nimmt Naturtöpfe bewusst nicht auf. Frag dafür beim Umwelt- oder Klimaschutzamt vor Ort nach.</p>
+    <p class="links"><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="quellen.html">So entstehen die Daten</a> · <a href="mailto:apps@rodday.de?subject=Feedback%20zu%20Naturt%C3%B6pfe">Feedback</a> · <a href="https://www.instagram.com/bjoern_rodday/" target="_blank" rel="noopener">Instagram</a></p>
+    <p>Weitere Projekte von Björn Rodday: <a href="https://apps.rodday.de/" target="_blank" rel="noopener">Apps von Björn Rodday</a> (Firmamentum, Morgenwärts) · <a href="https://kulturtoepfe.de/" target="_blank" rel="noopener">Kulturtöpfe</a> – Förderung für Kulturprojekte · <a href="https://kulturzettel-bayreuth.de/" target="_blank" rel="noopener">Kulturzettel</a> – Kulturtermine in Bayreuth</p>
+  </footer>
+</div>
+<div class="springen"><a href="#ergebnisse" id="springen">Passende Programme ansehen</a><button type="button" id="springen-merk" hidden>Merkliste</button></div>
+
+<div class="merk" id="merk" hidden role="dialog" aria-modal="true" aria-labelledby="merk-titel">
+  <div class="merk-innen">
+    <div class="merk-kopf">
+      <div>
+        <h2 id="merk-titel">Merkliste</h2>
+        <span class="stand" id="merk-stand"></span>
+      </div>
+      <button type="button" class="merk-zu" id="merk-zu">Schließen</button>
+    </div>
+    <div class="merk-aktionen">
+      <button type="button" class="haupt" id="merk-drucken">Drucken oder als PDF sichern</button>
+      <button type="button" id="merk-text">Als Text kopieren</button>
+      <button type="button" id="merk-link">Link teilen</button>
+      <button type="button" id="merk-uebernehmen" hidden>In meine Merkliste übernehmen</button>
+      <button type="button" id="merk-leeren">Liste leeren</button>
+      <span class="meldung" id="merk-meldung" aria-live="polite"></span>
+    </div>
+    <div class="merk-scroll"><div class="merk-raster" id="merk-raster"></div></div>
+    <p class="merk-hinweis">Ohne Gewähr. Maßgeblich sind allein die Ausschreibungen und Richtlinien der Fördergeber. „Bitte prüfen“ bezieht sich auf die Angaben im Fragebogen. Die Merkliste liegt nur in diesem Browser; der geteilte Link enthält nur die Programmkennungen.</p>
+  </div>
+</div>
+
+<script>
+(() => {
+const LAENDER = { BW:"Baden-Württemberg", BY:"Bayern", BE:"Berlin", BB:"Brandenburg", HB:"Bremen", HH:"Hamburg", HE:"Hessen", MV:"Mecklenburg-Vorpommern", NI:"Niedersachsen", NW:"Nordrhein-Westfalen", RP:"Rheinland-Pfalz", SL:"Saarland", SN:"Sachsen", ST:"Sachsen-Anhalt", SH:"Schleswig-Holstein", TH:"Thüringen" };
+const WER = { einzelperson:"Einzelperson", initiative:"Initiative ohne Rechtsform", verein:"Verein", ggmbh_stiftung:"gGmbH oder Stiftung", schule_kita:"Schule oder Kita", hochschule:"Hochschule", kommune:"Kommune", oeffentliche_einrichtung:"Öffentliche Einrichtung", unternehmen:"Unternehmen", land_forstwirtschaft:"Land- oder Forstwirtschaft" };
+const THEMEN = { bne:"BNE und Umweltbildung", natur_artenvielfalt:"Natur und Artenvielfalt", klimaschutz:"Klimaschutz", klimaanpassung_stadtgruen:"Klimaanpassung und Stadtgrün", energie_gebaeude:"Energie und Gebäude", wasser_meere:"Wasser und Meere", wald:"Wald", landwirtschaft_ernaehrung:"Landwirtschaft und Ernährung", kreislauf_konsum:"Kreislauf und Konsum", mobilitaet:"Mobilität", eine_welt:"Eine Welt", themenuebergreifend:"themenübergreifend" };
+const ARTEN = { bildungsprojekt:"Bildungsprojekt", praxisprojekt:"Maßnahme vor Ort", flaechen_pflege:"Flächen anlegen oder pflegen", veranstaltung_kampagne:"Veranstaltung oder Kampagne", investition_ausstattung:"Anschaffung oder Ausstattung", bau_sanierung:"Bau oder Sanierung", konzept_beratung:"Konzept oder Beratung", forschung_entwicklung:"Forschung und Entwicklung", publikation_medien:"Publikation oder Medien", austausch_vernetzung:"Austausch und Vernetzung", personal_struktur:"Personal und Aufbau", stipendium_qualifizierung:"Stipendium oder Fortbildung", preis_auszeichnung:"Preis oder Auszeichnung" };
+const SCHWER = { kinder_jugend:"Kinder und Jugend", teilhabe:"Teilhabe", ehrenamt:"Ehrenamt", gemeinschaftsprojekt:"Gemeinschaftsprojekt", laendlicher_raum:"ländlicher Raum", stadt_quartier:"Stadt und Quartier", international:"international", grenzueberschreitend:"Nachbarland", digitales:"Digitales", innovation_modell:"Modellvorhaben", kultur_kunst:"Kultur und Kunst", gesundheit:"Gesundheit" };
+const EBENEN = [["alle","Alle"],["eu","EU"],["bund","Bund"],["land","Land"],["bezirk","Region"],["stiftung","Stiftung"],["sonstige","Fonds und Lotterien"]];
+const EBENE_KURZ = { eu:"EU", bund:"Bund", land:"Land", bezirk:"Region", stiftung:"Stiftung", sonstige:"Fonds" };
+const ART = { zuschuss:"Zuschuss", stipendium:"Stipendium", preis:"Preis", darlehen:"Darlehen", sachleistung_beratung:"Sachleistung oder Beratung" };
+const RHYTHMUS = { laufend:"Antrag jederzeit", jaehrlich:"jährliche Ausschreibung", mehrere_termine:"mehrere Termine im Jahr", einmalig:"einmalige Ausschreibung", unbekannt:"Termine beim Fördergeber erfragen" };
+
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const heute = new Date(); heute.setHours(0,0,0,0);
+const fmtDatum = s => { const [y,m,d] = s.split("-"); return `${d}.${m}.${y}`; };
+const fmtEuro = n => n.toLocaleString("de-DE") + " €";
+const SPEICHER = "naturtoepfe-bogen";
+
+let ALLE = [], ebeneFilter = "alle", sichtbar = 30;
+
+function chips(container, map, name, type) {
+  for (const [k, v] of Object.entries(map)) {
+    const lab = el("label", "chip");
+    const inp = document.createElement("input");
+    inp.type = type; inp.name = name; inp.value = k; inp.id = `${name}-${k}`;
+    if (type === "radio") inp.addEventListener("click", e => { if (inp.dataset.war === "1") { inp.checked = false; inp.dataset.war = ""; update(); } });
+    lab.append(inp, el("span", null, v));
+    container.append(lab);
+  }
+}
+
+const FUELL = new Set(("ich du er sie es wir ihr man mein meine meinen meiner unser unsere unseren unserer euer eure ein eine einen einem einer eines der die das den dem des "
+ + "und oder aber auch noch sehr mehr wie was wer wo wann als so sich nicht kein keine keinen mit ohne für fuer von vom zum zur im in am an auf aus bei nach über ueber unter um zu bis "
+ + "ist sind war waren wird werden bin habe haben hat möchte möchten moechte will wollen würde würden wuerde gerne gern plane planen planung machen mache tun soll sollen kann können "
+ + "dass dafür dazu damit diese dieser dieses diesem neue neuen neues neu eigene eigenes eigenen bitte suche suchen brauche brauchen benötige geld finanzierung förderung foerderung "
+ + "projekt projekte projekts vorhaben idee ideen umwelt umweltschutz nachhaltig nachhaltige nachhaltigen nachhaltiges nachhaltigkeit ökologisch ökologische ökologischen thema rahmen jahr").split(/\s+/));
+const VERWANDT = [
+  [["bne","umweltbild","bildung","lernort","workshop","unterricht","pädagog"], ["bne","bildung","lern"]],
+  [["biene","insekt","wildblum","blühwiese","blühfläche","schmetterling","bestäub"], ["insekt","biene","blüh","artenvielfalt","biodivers"]],
+  [["vogel","igel","amphib","frosch","fledermaus","tier","artenschutz","biotop","naturschutz","hecke"], ["artenschutz","artenvielfalt","biotop","naturschutz","biodivers"]],
+  [["streuobst","obstbaum","obstwiese"], ["streuobst","obst"]],
+  [["baum","bäume","wald","forst","aufforst"], ["wald","baum","bäume","forst"]],
+  [["garten","gärten","schulgarten","hochbeet","gemüse","urban gardening"], ["garten","gärten","gemüse","acker"]],
+  [["acker","landwirt","bauern","hof","ökoland","saatgut","ernähr","lebensmittel","kantine","mensa"], ["landwirt","ernähr","lebensmittel","saatgut"]],
+  [["moor","fluss","bach","gewässer","see","meer","teich","quelle","wasser"], ["wasser","gewässer","moor","auen","meer"]],
+  [["solar","photovolt","balkonkraft","wärmepumpe","windkraft","strom","heizung","energie"], ["energie","solar","photovolt","wärme"]],
+  [["sanier","dämm","gebäude","vereinsheim"], ["sanier","gebäude","energie"]],
+  [["hitze","entsiegel","gründach","dachbegrün","fassadenbegrün","schwammstadt","regenwasser","trinkbrunnen"], ["hitze","entsiegel","begrün","klimaanpass","regenwasser"]],
+  [["müll","abfall","plastik","repair","reparatur","recycling","unverpackt","tausch","secondhand","zero waste"], ["abfall","reparatur","kreislauf","ressourcen","recycling","müll"]],
+  [["rad","fahrrad","lastenrad","carsharing","bus","mobilität","verkehr"], ["fahrrad","radverkehr","lastenrad","lastenfahr","mobilität"]],
+  [["sdg","fairtrade","fairer","entwicklungspol","globales"], ["entwicklungspol","global","fair","eine welt","sdg"]],
+  [["kinder","jugend","schule","schüler","kita"], ["kinder","jugend","schul","kita"]],
+  [["tschech"], ["tschech"]], [["polen","polnisch"], ["polen","poln"]], [["franz","frankreich"], ["frankreich","franz"]],
+  [["digital","online","app"], ["digital"]], [["inklus","barrierefrei","behinder"], ["inklus","barriere"]],
+];
+function stamm(w) { return w.length > 5 ? w.replace(/(innen|ungen|ung|en|er|es|em|e|n|s)$/, "") : w; }
+function stichworte(text) {
+  const roh = text.toLowerCase().replace(/[„“"'.!?()]/g, " ").split(/[\s,;:/]+/).filter(w => w.length > 2 && !FUELL.has(w) && !/^\d+$/.test(w));
+  return [...new Set(roh)].map(w => {
+    const s = stamm(w), such = new Set([s]);
+    for (const [aus, zu] of VERWANDT) if (aus.some(a => s.startsWith(a) || w.startsWith(a))) zu.forEach(z => such.add(z));
+    return { wort: w, such: [...such] };
+  });
+}
+function suchtext(p) {
+  return (p._text ||= [p.name, p.foerdergeber, p.kurzbeschreibung, p.hinweise || "", p.gebiet.beschreibung, p.region || "",
+    ...p.themen.map(s => THEMEN[s] || ""), ...p.projektarten.map(a => ARTEN[a] || ""), ...p.schwerpunkte.map(s => SCHWER[s] || "")].join(" ").toLowerCase());
+}
+function trifft(text, such) { return such.some(s => s.length >= 4 ? text.includes(s) : new RegExp(`(^|[^a-zäöüß])${s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}`).test(text)); }
+
+// Benötigte Fördersumme: Passt die bekannte Spanne des Programms zum gewählten Bereich?
+// ja = überschneidet sich sicher, teil = Höchstsumme liegt unter dem Bedarf, unbekannt = keine (ausreichende) Angabe, nein = Mindestsumme liegt darüber
+function summenPassung(p, q) {
+  if (q.bmin == null && q.bmax == null) return "ja";
+  const lo = p.summe_min, hi = p.summe_max;
+  if (lo != null && q.bmax != null && lo > q.bmax) return "nein";
+  if (hi != null) return (q.bmin == null || hi >= q.bmin) ? "ja" : "teil";
+  if (lo != null && (q.bmin == null || lo >= q.bmin)) return "ja";
+  return "unbekannt";
+}
+let zeigeTeil = false, zeigeUnbekannt = false, letztesBudget = "";
+
+function frage() {
+  const werte = n => [...document.querySelectorAll(`input[name="${n}"]:checked`)].map(i => i.value);
+  const [bmin, bmax] = ($("budget").value || "-").split("-").map(x => x === "" ? null : Number(x));
+  const worte = stichworte($("worte").value);
+  return { land: $("land").value, region: $("region").value, wer: werte("wer")[0] || "", themen: werte("themen"), arten: werte("arten"), schwer: werte("schwerpunkte"), bmin, bmax, worte, ruhende: $("ruhende").checked };
+}
+
+function naechsteFrist(p) {
+  const kommend = p.fristen.filter(f => new Date(f.datum) >= heute).sort((a,b) => a.datum.localeCompare(b.datum));
+  return kommend[0] || null;
+}
+
+function bewerte(p, q) {
+  const grund = [], pruefen = []; let punkte = 0;
+  if (p.ruht && !q.ruhende) return null;
+  const g = p.gebiet;
+  if (q.land) {
+    const ueberall = g.typ === "bundesweit" || g.typ === "eu_weit" || (g.laender.length === 0);
+    if (!ueberall) {
+      if (!g.laender.includes(q.land)) return null;
+      if (q.region) {
+        if (p.region && p.region !== q.region) return null;
+        if (g.regionen && g.regionen.length && !g.regionen.includes(q.region)) return null;
+      }
+      grund.push(p.region || (q.region && g.regionen && g.regionen.includes(q.region) ? q.region : LAENDER[q.land]));
+      if (!p.region && g.teilweise) pruefen.push(`gilt nur in Teilen des Gebiets (${g.beschreibung.length > 110 ? g.beschreibung.slice(0, 108).replace(/[ ,;(]+\S*$/, "") + " …" : g.beschreibung})`);
+      punkte += 1;
+    }
+  }
+  if (q.wer) {
+    if (p.foerderberechtigte.length && !p.foerderberechtigte.includes(q.wer)) return null;
+    if (p.foerderberechtigte.includes(q.wer)) grund.push(WER[q.wer]);
+  }
+  if (q.themen.length) {
+    const t = q.themen.filter(s => p.themen.includes(s));
+    if (t.length) { punkte += 4; grund.push(...t.map(s => THEMEN[s])); }
+    else if (p.themen.includes("themenuebergreifend") || !p.themen.length) { punkte += 1; grund.push("themenübergreifend"); }
+    else return null;
+  }
+  if (q.arten.length) {
+    const t = q.arten.filter(a => p.projektarten.includes(a));
+    if (t.length) { punkte += 3 + Math.min(t.length - 1, 2); grund.push(...t.map(a => ARTEN[a])); }
+    else punkte -= 3;
+  }
+  if (q.schwer.length) {
+    const t = q.schwer.filter(s => p.schwerpunkte.includes(s));
+    punkte += 2 * t.length; grund.push(...t.map(s => SCHWER[s]));
+  }
+  const summe = summenPassung(p, q);
+  if (summe === "nein") return null;
+  if (summe === "teil") { punkte -= 3; pruefen.push(`deckt nur einen Teil des Bedarfs: höchstens ${fmtEuro(p.summe_max)}`); }
+  if (summe === "unbekannt") { punkte -= 1; pruefen.push(p.summe_min != null ? `Höchstsumme nicht veröffentlicht (ab ${fmtEuro(p.summe_min)})` : "Fördersumme nicht veröffentlicht"); }
+  if (q.worte.length) {
+    const text = suchtext(p);
+    const t = q.worte.filter(w => trifft(text, w.such));
+    if (!t.length) return null;
+    punkte += 2 * t.length; grund.push(...t.map(w => `„${w.wort}“`));
+  }
+  if (p.schwerpunkte.includes("grenzueberschreitend") && !q.schwer.includes("grenzueberschreitend")) pruefen.push("nur mit Partnern aus dem Ausland");
+  const f = naechsteFrist(p);
+  if (f) { const tage = (new Date(f.datum) - heute) / 864e5; if (tage <= 120) punkte += 0.5; }
+  if (p.ruht) punkte -= 5;
+  return { p, punkte, grund: [...new Set(grund)], pruefen, frist: f, summe };
+}
+
+function stempel(t) {
+  const p = t.p, s = el("div", "stempel");
+  if (p.ruht) { s.classList.add("grau"); s.append(el("span","k","Derzeit"), el("span","d klein","keine Runde")); return s; }
+  if (t.frist) {
+    const tage = Math.round((new Date(t.frist.datum) - heute) / 864e5);
+    if (t.frist.voraussichtlich) { s.classList.add("vor"); s.title = "Aus der wiederkehrenden Fristregel abgeleitet, vom Fördergeber noch nicht bestätigt"; }
+    s.append(el("span","k", t.frist.art === "interessenbekundung" ? "Interesse bis" : t.frist.voraussichtlich ? "voraussichtl. bis" : "Eingang bis"),
+             el("span","d", fmtDatum(t.frist.datum)),
+             el("span","t", tage === 0 ? "heute" : tage === 1 ? "morgen" : `noch ${tage} Tage`));
+    if (!t.frist.voraussichtlich && tage <= 7) s.classList.add("eil");
+    return s;
+  }
+  if (p.frist_rhythmus === "laufend") { s.classList.add("ruhig"); s.append(el("span","k","Antrag"), el("span","d","jederzeit")); return s; }
+  s.classList.add("grau"); s.title = "Keine Frist veröffentlicht – bitte beim Fördergeber nachfragen"; s.append(el("span","k","Frist"), el("span","d klein","nicht bekannt"));
+  return s;
+}
+
+const FELD = { summe_min: "Fördersumme", summe_max: "Fördersumme", foerderberechtigte: "Antragsberechtigung", eigenanteil: "Eigenanteil",
+  frist_rhythmus: "Fristen", fristen: "Fristen", richtlinie_url: "Richtlinie", url: "Link", kurzbeschreibung: "Beschreibung", gebiet: "Gebiet",
+  "gebiet.beschreibung": "Gebiet", "gebiet.ags": "Gebiet", "gebiet.laender": "Gebiet", projektarten: "Förderzwecke", themen: "Themen",
+  hinweise: "Hinweise", schwerpunkte: "Schwerpunkte", name: "Name", foerdergeber: "Fördergeber", foerderart: "Förderart" };
+function unbestaetigt(p) { return [...new Set((p.unsicher || []).map(f => FELD[f] || f))]; }
+
+// Merkliste: nur im lokalen Speicher dieses Browsers, kein Cookie
+const MERK = "naturtoepfe-merkliste";
+let merk = []; try { const m = JSON.parse(localStorage.getItem(MERK) || "[]"); if (Array.isArray(m)) merk = m.filter(x => typeof x === "string"); } catch (e) {}
+let merkAnsicht = null, merkGeteilt = false, merkFokus = null;
+function merkSpeichern() { try { merk.length ? localStorage.setItem(MERK, JSON.stringify(merk)) : localStorage.removeItem(MERK); } catch (e) {} merkZaehler(); }
+function merkUmschalten(id) { merk = merk.includes(id) ? merk.filter(x => x !== id) : [...merk, id]; merkSpeichern(); }
+function merkZaehler() {
+  const n = merk.filter(id => ALLE.some(p => p.id === id)).length;
+  $("merk-zahl").textContent = n; $("merk-auf").hidden = !n;
+  $("springen-merk").hidden = !n; $("springen-merk").textContent = `Merkliste (${n})`;
+  $("merk-oben-zahl").textContent = n || "";
+}
+function summeText(p) {
+  if (p.summe_max != null && p.summe_min != null) return `${fmtEuro(p.summe_min)} bis ${fmtEuro(p.summe_max)}`;
+  if (p.summe_max != null) return `bis ${fmtEuro(p.summe_max)}`;
+  if (p.summe_min != null) return `ab ${fmtEuro(p.summe_min)}`;
+  return "";
+}
+function fristText(p) {
+  if (p.ruht) return "derzeit keine Ausschreibung";
+  const f = naechsteFrist(p);
+  if (f) return fmtDatum(f.datum) + (f.voraussichtlich ? " (voraussichtlich, noch nicht bestätigt)" : "") + (f.hinweis ? ` – ${f.hinweis}` : "");
+  return p.frist_rhythmus === "laufend" ? "Antrag jederzeit" : "nicht bekannt – beim Fördergeber nachfragen";
+}
+const MERK_ZEILEN = [
+  ["Frist", fristText], ["Fördersumme", summeText], ["Förderart", p => ART[p.foerderart] || p.foerderart],
+  ["Eigenanteil", p => p.eigenanteil || ""], ["Antragsberechtigt", p => p.foerderberechtigte.map(x => WER[x] || x).join(", ")],
+  ["Gebiet", p => p.region || p.gebiet.beschreibung], ["Bitte prüfen", p => ((bewerte(p, frage()) || {}).pruefen || []).join(" · ")],
+  ["Worauf achten", p => p.hinweise || ""], ["In der Ausschreibung prüfen", p => unbestaetigt(p).join(", ")],
+];
+function merkZeichnen() {
+  const progs = merkAnsicht.map(id => ALLE.find(p => p.id === id)).filter(Boolean);
+  const r = $("merk-raster"); r.replaceChildren();
+  r.style.setProperty("--n", Math.max(progs.length, 1)); r.style.setProperty("--zr", MERK_ZEILEN.length + 2);
+  $("merk-stand").textContent = `${progs.length} ${progs.length === 1 ? "Programm" : "Programme"} · ${$("stand").textContent.replace(/^Stand /, "Stand ")}`;
+  $("merk-uebernehmen").hidden = !merkGeteilt || progs.every(p => merk.includes(p.id));
+  $("merk-leeren").hidden = merkGeteilt || !progs.length;
+  ["merk-drucken", "merk-text", "merk-link"].forEach(id => $(id).disabled = !progs.length);
+  if (!progs.length) { r.append(el("p", "merk-hinweis", "Die Merkliste ist leer. Mit „Merken“ an einem Programm legst Du es hier ab.")); return; }
+  for (const p of progs) {
+    const sp = el("div", "merk-spalte");
+    const kopf = el("div", "merk-name");
+    kopf.append(el("div", "geber", `${EBENE_KURZ[p.ebene] || ""} · ${p.foerdergeber}`));
+    const h = el("h3"); const a = el("a", null, p.name);
+    a.href = /naturtoepfe\.de$/.test(location.hostname) ? `programm/${encodeURIComponent(p.id)}.html` : p.url; h.append(a); kopf.append(h);
+    if (!merkGeteilt) { const raus = el("button", "merk-raus", "Entfernen"); raus.type = "button";
+      raus.addEventListener("click", () => { merkUmschalten(p.id); merkAnsicht = merkAnsicht.filter(x => x !== p.id); merkZeichnen(); update(true); }); kopf.append(raus); }
+    sp.append(kopf);
+    for (const [lab, f] of MERK_ZEILEN) {
+      const v = f(p); const z = el("div", "merk-zelle" + (!v ? " ohne" : "") + (lab === "Bitte prüfen" && v ? " warn" : ""));
+      z.append(el("span", "lab", lab), el("div", null, v || "–")); sp.append(z);
+    }
+    const fu = el("div", "merk-fuss"); const l = el("a", null, "Zur Ausschreibung ↗"); l.href = p.url; l.target = "_blank"; l.rel = "noopener"; fu.append(l); sp.append(fu);
+    r.append(sp);
+  }
+}
+function merkOeffnen(ids, geteilt) {
+  merkAnsicht = ids; merkGeteilt = !!geteilt; merkFokus = document.activeElement;
+  $("merk-meldung").textContent = ""; $("merk-leeren").textContent = "Liste leeren"; $("merk-leeren").dataset.sicher = "";
+  merkZeichnen(); $("merk").hidden = false; document.body.classList.add("merk-offen"); $("merk-zu").focus();
+}
+function merkSchliessen() {
+  $("merk").hidden = true; document.body.classList.remove("merk-offen");
+  if (/^#merkliste/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search);
+  if (merkFokus && merkFokus.focus) merkFokus.focus();
+}
+function merkMelden(t) { $("merk-meldung").textContent = t; setTimeout(() => { if ($("merk-meldung").textContent === t) $("merk-meldung").textContent = ""; }, 4000); }
+async function kopieren(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch (e) {
+    const t = el("textarea"); t.value = text; t.style.position = "fixed"; t.style.opacity = "0"; document.body.append(t); t.select();
+    let ok = false; try { ok = document.execCommand("copy"); } catch (e2) {} t.remove(); return ok;
+  }
+}
+function merkText() {
+  const progs = merkAnsicht.map(id => ALLE.find(p => p.id === id)).filter(Boolean);
+  const zeilen = progs.map((p, i) => {
+    const teile = [`${i + 1}. ${p.name} – ${p.foerdergeber}`];
+    for (const [lab, f] of MERK_ZEILEN) { if (lab === "Worauf achten") continue; const v = f(p); if (v) teile.push(`   ${lab}: ${v}`); }
+    teile.push(`   Ausschreibung: ${p.url}`); return teile.join("\n");
+  });
+  return `Naturtöpfe – Merkliste (${$("stand").textContent})\n\n${zeilen.join("\n\n")}\n\nOhne Gewähr. Maßgeblich sind die Ausschreibungen der Fördergeber. https://naturtoepfe.de/`;
+}
+function merkLink() { return `${location.origin}${location.pathname}#merkliste=${merkAnsicht.map(encodeURIComponent).join(",")}`; }
+function merkAusAdresse() {
+  const m = location.hash.match(/^#merkliste(?:=(.*))?$/); if (!m) return false;
+  const ids = m[1] ? m[1].split(",").map(decodeURIComponent).filter(Boolean) : null;
+  merkOeffnen(ids || [...merk], !!ids && ids.join() !== merk.join()); return true;
+}
+function merkEinrichten() {
+  merkZaehler();
+  $("merk-auf").addEventListener("click", () => merkOeffnen([...merk], false));
+  $("springen-merk").addEventListener("click", () => merkOeffnen([...merk], false));
+  $("merk-zu").addEventListener("click", merkSchliessen);
+  document.addEventListener("keydown", e => { if (e.key === "Escape" && !$("merk").hidden) merkSchliessen(); });
+  $("merk-drucken").addEventListener("click", () => window.print());
+  $("merk-text").addEventListener("click", async () => merkMelden(await kopieren(merkText()) ? "Text kopiert" : "Kopieren nicht möglich"));
+  $("merk-link").addEventListener("click", async () => {
+    const url = merkLink();
+    if (navigator.share && matchMedia("(pointer: coarse)").matches) { try { await navigator.share({ title: "Naturtöpfe – Merkliste", url }); return; } catch (e) { if (e.name === "AbortError") return; } }
+    merkMelden(await kopieren(url) ? "Link kopiert" : "Kopieren nicht möglich");
+  });
+  $("merk-uebernehmen").addEventListener("click", () => {
+    merkAnsicht.forEach(id => { if (!merk.includes(id)) merk.push(id); }); merkSpeichern();
+    merkGeteilt = false; merkZeichnen(); update(true); merkMelden("Übernommen");
+  });
+  $("merk-leeren").addEventListener("click", e => {
+    const b = e.currentTarget;
+    if (!b.dataset.sicher) { b.dataset.sicher = "1"; b.textContent = "Wirklich leeren?"; return; }
+    merk = []; merkSpeichern(); merkAnsicht = []; merkZeichnen(); update(true); merkMelden("Liste geleert");
+  });
+  window.addEventListener("hashchange", merkAusAdresse);
+  merkAusAdresse();
+}
+
+function karte(t) {
+  const p = t.p;
+  const a = el("article", "prog" + (p.ruht ? " ruht" : "")); a.id = `p-${p.id}`;
+  const kopf = el("div", "prog-kopf"), titel = el("div", "prog-titel");
+  const geber = el("div", "geber");
+  geber.append(el("span", "ebene", EBENE_KURZ[p.ebene] || p.ebene), " · ", el("span", null, p.foerdergeber));
+  titel.append(geber, el("h3", null, p.name));
+  const geld = el("div"); geld.append(el("span", "k", "Fördersumme"));
+  geld.append(p.summe_max != null ? el("span", "d", `bis ${fmtEuro(p.summe_max)}`) : p.summe_min != null ? el("span", "d", `ab ${fmtEuro(p.summe_min)}`) : el("span", "d klein", "nicht veröffentlicht"));
+  if (p.summe_max != null && p.summe_min != null) geld.append(el("span", "t", `mindestens ${fmtEuro(p.summe_min)}`));
+  const werte = el("div", "werte"); werte.append(geld, stempel(t));
+  kopf.append(titel, werte);
+  a.append(kopf);
+
+  const fakten = el("div", "fakten");
+  const add = (k, v) => { const s = el("span"); s.append(k + " "); s.append(el("b", null, v)); fakten.append(s); };
+  add("Art:", ART[p.foerderart] || p.foerderart);
+  if (p.gebiet.typ !== "bundesweit" && p.gebiet.typ !== "eu_weit") add("Gebiet:", p.region || p.gebiet.beschreibung);
+  if (!t.frist && !p.ruht) add("Rhythmus:", RHYTHMUS[p.frist_rhythmus] || "");
+  a.append(fakten);
+  a.append(el("p", "kurz", p.kurzbeschreibung));
+
+  if (t.grund.length) {
+    const w = el("div", "warum"); w.append("Passt wegen ");
+    t.grund.slice(0, 6).forEach((g, i) => { if (i) w.append(" "); w.append(el("em", null, g)); });
+    a.append(w);
+  }
+
+  if (t.pruefen && t.pruefen.length) {
+    const w = el("div", "pruefen"); w.append(el("b", null, "Bitte prüfen: "), t.pruefen.join(" · "));
+    a.append(w);
+  }
+
+  const d = el("details", "mehr"); d.append(el("summary", null, "Worauf achten"));
+  const dl = el("dl");
+  const zeile = (k, v) => { if (!v) return; dl.append(el("dt", null, k), el("dd", null, v)); };
+  zeile("Hinweise", p.hinweise);
+  zeile("Eigenanteil", p.eigenanteil);
+  zeile("Antragsberechtigt", p.foerderberechtigte.map(x => WER[x] || x).join(", "));
+  zeile("Gebiet", p.gebiet.beschreibung);
+  if (p.fristen.length) zeile("Fristen", p.fristen.map(f => fmtDatum(f.datum) + (f.hinweis ? ` (${f.hinweis})` : "")).join("; "));
+  if (p.endet) zeile("Läuft bis", fmtDatum(p.endet));
+  if (p.richtlinie_url) { dl.append(el("dt", null, "Richtlinie")); const dd = el("dd"); const l = el("a", null, "Richtlinie öffnen"); l.href = p.richtlinie_url; l.target = "_blank"; l.rel = "noopener"; dd.append(l); dl.append(dd); }
+  d.append(dl); a.append(d);
+
+  const fuss = el("div", "fuss");
+  const link = el("a", null, "Zur Ausschreibung ↗"); link.href = p.url; link.target = "_blank"; link.rel = "noopener";
+  const info = el("span", null, `geprüft am ${fmtDatum(p.zuletzt_geprueft)}`);
+  const offen = unbestaetigt(p);
+  if (offen.length) { info.append(" · "); const u = el("span", "unsicher", "Bitte in der Ausschreibung prüfen: " + offen.join(", ")); u.title = "Diese Angaben ließen sich an der Originalseite des Fördergebers nicht eindeutig belegen."; info.append(u); }
+  const mk = el("button", "merk-btn"); mk.type = "button"; mk.dataset.id = p.id;
+  const mkZeigen = () => { const on = merk.includes(p.id); mk.setAttribute("aria-pressed", String(on)); mk.textContent = on ? "Gemerkt" : "Merken"; };
+  mk.addEventListener("click", () => { merkUmschalten(p.id); mkZeigen(); }); mkZeigen();
+  const l = el("span"); l.append(link);
+  if (/naturtoepfe\.de$/.test(location.hostname)) {
+    const det = el("a", "detail", "Alle Angaben"); det.href = `programm/${encodeURIComponent(p.id)}.html`;
+    l.append(" · ", det);
+  }
+  l.append(" ", mk); fuss.append(l, info);
+  a.append(fuss);
+  return a;
+}
+
+
+// Trennstellen für schmale Kacheln
+const KACHEL = { bne: "BNE und Umwelt\u00adbildung", natur_artenvielfalt: "Natur und Arten\u00advielfalt", klimaschutz: "Klima\u00adschutz", klimaanpassung_stadtgruen: "Klima\u00adanpassung und Stadtgrün", landwirtschaft_ernaehrung: "Landwirt\u00adschaft und Ernährung", themenuebergreifend: "Themen\u00adübergreifend" };
+function zuDenErgebnissen() { $("ergebnisse").scrollIntoView({ behavior: "smooth", block: "start" }); }
+function setzeThemen(liste) { document.querySelectorAll('input[name="themen"]').forEach(i => { i.checked = liste.includes(i.value); }); }
+function schnellstartEinrichten() {
+  for (const [k, v] of Object.entries(WER)) $("s-wer").append(new Option(v, k));
+  for (const [k, v] of Object.entries(LAENDER)) $("s-land").append(new Option(v, k));
+  for (const [k, v] of Object.entries(THEMEN)) $("s-thema").append(new Option(v, k));
+  $("s-wer").addEventListener("change", () => { document.querySelectorAll('input[name="wer"]').forEach(i => { i.checked = i.value === $("s-wer").value; }); update(); });
+  $("s-land").addEventListener("change", () => { $("land").value = $("s-land").value; regionenFuer($("land").value); $("region").value = ""; update(); });
+  $("s-thema").addEventListener("change", () => { setzeThemen($("s-thema").value ? [$("s-thema").value] : []); update(); });
+  $("s-los").addEventListener("click", () => ($("bald").hidden ? zuDenErgebnissen() : $("bald").scrollIntoView({ behavior: "smooth", block: "start" })));
+  const box = $("kacheln");
+  for (const [k, v] of Object.entries(THEMEN)) {
+    const b = el("button", "kachel"); b.type = "button"; b.dataset.thema = k; 
+    const bild = el("img"); bild.src = `assets/bilder/${k}.webp`; bild.alt = ""; bild.width = bild.height = 144; bild.loading = "lazy";
+    b.append(bild, el("b", null, KACHEL[k] || v), el("span", null, "–"));
+    b.addEventListener("click", () => { const an = b.getAttribute("aria-pressed") === "true"; setzeThemen(an ? [] : [k]); update(); if (!an) zuDenErgebnissen(); });
+    box.append(b);
+  }
+  $("filter-auf").addEventListener("click", () => { const auf = $("bogen").classList.toggle("offen"); $("filter-auf").setAttribute("aria-expanded", String(auf)); $("filter-auf").textContent = auf ? "Filter ausblenden" : "Weitere Filter"; });
+  $("merk-oben").addEventListener("click", () => merkOeffnen([...merk], false));
+}
+// Schnellstart, Kacheln und „Bald fällig“ nach jeder Änderung angleichen.
+function einstiegAngleichen(q, treffer) {
+  $("s-wer").value = q.wer || ""; $("s-land").value = q.land || ""; $("s-thema").value = q.themen.length === 1 ? q.themen[0] : "";
+  const ohneThema = { ...q, themen: [] };
+  const zahl = {}; ALLE.map(p => bewerte(p, ohneThema)).filter(Boolean).forEach(t => t.p.themen.forEach(x => zahl[x] = (zahl[x] || 0) + 1));
+  document.querySelectorAll(".kachel").forEach(b => {
+    const k = b.dataset.thema; b.querySelector("span").textContent = String(zahl[k] || 0);
+    b.setAttribute("aria-label", `${THEMEN[k]}, ${zahl[k] || 0} Programme`);
+    b.setAttribute("aria-pressed", String(q.themen.length === 1 && q.themen[0] === k));
+  });
+  const leer = !q.land && !q.wer && !q.themen.length && !q.arten.length && !q.schwer.length && !q.worte.length;
+  const bald = treffer.filter(t => t.frist && !t.p.ruht && !t.frist.voraussichtlich && (new Date(t.frist.datum) - heute) / 864e5 <= 30)
+    .sort((a, b) => a.frist.datum.localeCompare(b.frist.datum));
+  const box = $("bald"); box.replaceChildren(); box.hidden = !bald.length;
+  if (!bald.length) return;
+  const kopf = el("div", "kopf");
+  const h = el("h2", null, "Bald fällig"); h.id = "bald-titel"; h.append(el("span", "n", String(bald.length)));
+  const alle = el("button", null, "Alle Fristen anzeigen"); alle.type = "button";
+  alle.addEventListener("click", () => { $("sortierung").value = "frist"; ebeneFilter = "alle"; update(); zuDenErgebnissen(); });
+  kopf.append(h, el("p", null, leer ? "Fristen der nächsten 30 Tage, über alle Programme." : "Fristen der nächsten 30 Tage, passend zu Deinen Angaben."), alle);
+  const reihe = el("div", "fristen-reihe"); box.append(kopf, reihe);
+  bald.slice(0, 4).forEach(t => {
+    const p = t.p, tage = Math.round((new Date(t.frist.datum) - heute) / 864e5);
+    const a = el("a", "frist-zeile" + (tage <= 7 ? " eil" : "")); a.href = `#p-${p.id}`;
+    const name = el("div", "name"); name.append(el("b", null, p.name), el("small", null, `${EBENE_KURZ[p.ebene] || p.ebene} · ${p.foerdergeber}`));
+    const summe = el("div"); summe.append(el("span", "klein", "Fördersumme"));
+    summe.append(p.summe_max != null ? el("span", "summe", `bis ${fmtEuro(p.summe_max)}`) : p.summe_min != null ? el("span", "summe", `ab ${fmtEuro(p.summe_min)}`) : el("span", "summe ohne", ART[p.foerderart] || "nicht veröffentlicht"));
+    const frist = el("div"); frist.append(el("span", "klein", "Frist"), el("span", "datum", fmtDatum(t.frist.datum)),
+      el("span", "tage", (tage === 0 ? "heute" : tage === 1 ? "morgen" : `noch ${tage} Tage`) + (t.frist.hinweis && /^nur /.test(t.frist.hinweis) ? ` · ${t.frist.hinweis}` : "")));
+    const passt = el("div", "passt"); t.grund.slice(0, 3).forEach(g => passt.append(el("i", null, g)));
+    a.append(name, summe, frist, passt);
+    a.addEventListener("click", e => { e.preventDefault(); $("sortierung").value = "frist"; ebeneFilter = "alle"; update(); const z = document.getElementById(`p-${p.id}`); if (z) z.scrollIntoView({ behavior: "smooth", block: "center" }); });
+    reihe.append(a);
+  });
+}
+
+function update(keepSichtbar) {
+  const q = frage();
+  if (!keepSichtbar) sichtbar = 30;
+  speichern(q);
+  if ($("budget").value !== letztesBudget) { letztesBudget = $("budget").value; zeigeTeil = zeigeUnbekannt = false; }
+  const alleTreffer = ALLE.map(p => bewerte(p, q)).filter(Boolean);
+  const nTeil = alleTreffer.filter(t => t.summe === "teil").length, nUnb = alleTreffer.filter(t => t.summe === "unbekannt").length;
+  const treffer = alleTreffer.filter(t => t.summe === "ja" || (t.summe === "teil" && zeigeTeil) || (t.summe === "unbekannt" && zeigeUnbekannt));
+  const sb = $("summen-hinweis"); sb.replaceChildren();
+  if (nTeil || nUnb) {
+    const zeile = (an, text, fn) => { const b = el("button", "link", an ? "ausblenden" : "einblenden"); b.type = "button"; b.addEventListener("click", fn);
+      const d = el("div"); d.append(`${text} ${an ? "werden angezeigt" : "sind ausgeblendet"} – `, b); return d; };
+    if (nTeil) sb.append(zeile(zeigeTeil, `${nTeil} ${nTeil === 1 ? "Programm" : "Programme"} mit kleinerer Höchstsumme`, () => { zeigeTeil = !zeigeTeil; update(); }));
+    if (nUnb) sb.append(zeile(zeigeUnbekannt, `${nUnb} ${nUnb === 1 ? "Programm" : "Programme"} ohne veröffentlichte Fördersumme`, () => { zeigeUnbekannt = !zeigeUnbekannt; update(); }));
+  }
+  sb.hidden = !(nTeil || nUnb);
+  const zaehl = { alle: treffer.length };
+  treffer.forEach(t => zaehl[t.p.ebene] = (zaehl[t.p.ebene] || 0) + 1);
+  zeichneEbenen(zaehl);
+  einstiegAngleichen(q, treffer);
+  let liste = ebeneFilter === "alle" ? treffer : treffer.filter(t => t.p.ebene === ebeneFilter);
+  const fristKey = t => t.frist ? t.frist.datum : (t.p.frist_rhythmus === "laufend" ? "9998" : "9999");
+  const sort = $("sortierung").value;
+  liste.sort((a, b) =>
+    sort === "frist" ? fristKey(a).localeCompare(fristKey(b)) :
+    sort === "summe" ? (b.p.summe_max || 0) - (a.p.summe_max || 0) :
+    (b.punkte - a.punkte) || fristKey(a).localeCompare(fristKey(b)));
+
+  const leer = !q.land && !q.wer && !q.themen.length && !q.arten.length && !q.schwer.length && !q.worte.length && q.bmin == null && q.bmax == null;
+  $("anzahl").textContent = liste.length;
+  $("treffer-text").textContent = leer ? (liste.length === 1 ? "Programm insgesamt" : "Programme insgesamt") : (liste.length === 1 ? "passendes Programm" : "passende Programme");
+  const ruhend = ALLE.filter(p => p.ruht).length;
+  $("erfasst").textContent = `${ALLE.length} Programme erfasst, davon ${ALLE.length - ruhend} mit laufender oder regelmäßiger Ausschreibung` +
+    (q.ruhende ? "" : `; ${ruhend} ohne laufende Ausschreibung sind ausgeblendet`) + ". „Voraussichtlich“ heißt: Frist aus der Fristregel abgeleitet, noch nicht bestätigt.";
+  $("springen").textContent = leer ? "Programme ansehen" : `${liste.length} passende Programme ansehen`;
+
+  const box = $("liste"); box.replaceChildren();
+  if (!liste.length) {
+    const l = el("div", "leer", "Dazu passt gerade nichts. Nimm eine Angabe zurück, zum Beispiel die Fördersumme oder ein Stichwort, oder zeig auch Programme ohne laufende Ausschreibung.");
+    box.append(l); return;
+  }
+  liste.slice(0, sichtbar).forEach(t => box.append(karte(t)));
+  if (liste.length > sichtbar) {
+    const b = el("button", "mehr-laden", `Weitere ${Math.min(30, liste.length - sichtbar)} von ${liste.length - sichtbar} anzeigen`);
+    b.type = "button"; b.addEventListener("click", () => { sichtbar += 30; update(true); });
+    box.append(b);
+  }
+}
+
+function zeichneEbenen(zaehl) {
+  const box = $("ebenen"); box.replaceChildren();
+  for (const [k, v] of EBENEN) {
+    if (k !== "alle" && !zaehl[k]) continue;
+    const b = el("button"); b.type = "button"; b.setAttribute("aria-pressed", String(ebeneFilter === k));
+    b.append(v, el("span", "n", String(zaehl[k] || 0)));
+    b.addEventListener("click", () => { ebeneFilter = k; update(); });
+    box.append(b);
+  }
+  if (ebeneFilter !== "alle" && !zaehl[ebeneFilter]) { ebeneFilter = "alle"; }
+}
+
+function regionenFuer(land) {
+  const sel = $("region"), alt = sel.value;
+  sel.replaceChildren(new Option("Alle Regionen des Landes", ""));
+  const regs = [...new Set(ALLE.filter(p => p.region && p.gebiet.laender.includes(land)).map(p => p.region))].sort((a,b) => a.localeCompare(b, "de"));
+  regs.forEach(r => sel.append(new Option(r, r)));
+  sel.hidden = !regs.length;
+  if (regs.includes(alt)) sel.value = alt;
+}
+
+function speichern(q) {
+  if (!$("merken").checked) { try { localStorage.removeItem(SPEICHER); } catch (e) {} return; }
+  try { localStorage.setItem(SPEICHER, JSON.stringify({ land: q.land, region: q.region, wer: q.wer, themen: q.themen, arten: q.arten, schwer: q.schwer, budget: $("budget").value, worte: $("worte").value, ruhende: q.ruhende })); } catch (e) {}
+}
+function laden() {
+  let s = null; try { s = JSON.parse(localStorage.getItem(SPEICHER) || "null"); } catch (e) {}
+  if (!s) return;
+  $("merken").checked = true;
+  $("land").value = s.land || ""; regionenFuer(s.land || ""); $("region").value = s.region || "";
+  const setze = (n, vals) => (vals || []).forEach(v => { const i = $(`${n}-${v}`); if (i) i.checked = true; });
+  setze("wer", s.wer ? [s.wer] : []); setze("themen", s.themen); setze("arten", s.arten); setze("schwerpunkte", s.schwer);
+  $("budget").value = s.budget || ""; $("worte").value = s.worte || ""; $("ruhende").checked = !!s.ruhende;
+}
+
+function start(daten) {
+  ALLE = daten.programme;
+  // Programme mit festem Ende blenden sich nach dem letzten Tag selbst aus.
+  const tag = `${heute.getFullYear()}-${String(heute.getMonth() + 1).padStart(2, "0")}-${String(heute.getDate()).padStart(2, "0")}`;
+  ALLE.forEach(p => { if (p.endet && p.endet < tag) p.ruht = true; });
+  $("stand").textContent = `Stand ${fmtDatum(daten.stand)}`;
+  $("z-programme").textContent = ALLE.length;
+  $("z-fristen").textContent = ALLE.filter(p => { const f = naechsteFrist(p); return f && !p.ruht && !f.voraussichtlich && (new Date(f.datum) - heute) / 864e5 <= 30; }).length;
+  $("z-geber").textContent = new Set(ALLE.map(p => p.foerdergeber)).size;
+  $("z-laufend").textContent = ALLE.filter(p => !p.ruht).length;
+  for (const [k, v] of Object.entries(LAENDER)) $("land").append(new Option(v, k));
+  chips($("wer"), WER, "wer", "radio");
+  chips($("themen"), THEMEN, "themen", "checkbox");
+  chips($("arten"), ARTEN, "arten", "checkbox");
+  chips($("schwerpunkte"), SCHWER, "schwerpunkte", "checkbox");
+  laden();
+  schnellstartEinrichten();
+  document.querySelectorAll('input[name="wer"]').forEach(i => i.addEventListener("pointerdown", () => { i.dataset.war = i.checked ? "1" : ""; }));
+  $("bogen").addEventListener("input", e => { if (e.target.id === "land") regionenFuer($("land").value); update(); });
+  $("bogen").addEventListener("submit", e => e.preventDefault());
+  $("sortierung").addEventListener("change", () => update());
+  $("ruhende").addEventListener("change", () => update());
+  $("leeren").addEventListener("click", () => { $("bogen").reset(); $("region").hidden = true; ebeneFilter = "alle"; update(); });
+  update();
+  merkEinrichten();
+}
+
+// Start in Hell (Björns gewählter Entwurf); Auto folgt dem System, die Wahl merkt sich der Browser
+const THEMA = "naturtoepfe-thema";
+function setzeThema(t) {
+  if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+  else document.documentElement.removeAttribute("data-theme");
+  document.querySelectorAll(".thema button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.thema === t)));
+}
+let gemerkt = "light"; try { gemerkt = localStorage.getItem(THEMA) || "light"; } catch (e) {}
+setzeThema(gemerkt);
+document.querySelectorAll(".thema button").forEach(b => b.addEventListener("click", () => {
+  setzeThema(b.dataset.thema);
+  try { localStorage.setItem(THEMA, b.dataset.thema); } catch (e) {}
+}));
+
+fetch("programme.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(start).catch(() => {
+  $("liste").replaceChildren(el("div", "leer", "Die Programmliste konnte nicht geladen werden. Lade die Seite bitte neu."));
+});
+})();
+</script>
+</body>
+</html>
