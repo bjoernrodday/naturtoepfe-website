@@ -321,6 +321,14 @@ section.bald { --accent: var(--kupfer-tief); }
   radial-gradient(120vw 420px at 0% 60px, var(--licht-kuehl) 0%, transparent 72%) no-repeat,
   radial-gradient(130vw 460px at 100% 210px, var(--licht-warm) 0%, transparent 70%) no-repeat,
   var(--paper); } }
+/* Verbindung zu Morgenwärts (Björn, 17.12.2026): Menüpunkt und Ziel neben dem gewählten Thema */
+.leiste .morgen { white-space: nowrap; } #ergebnisse { scroll-margin-top: 20px; }
+@media (max-width: 960px) { .leiste .morgen .ziele { display: none; } .leiste nav { gap: 6px 18px; } }
+.un-ziel { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 16px; margin: 0; }
+.un-ziel[hidden] { display: none; }
+.un-ziel b { font-family: var(--font-display); font-weight: 600; font-size: 1.45rem; line-height: 1.15; }
+.un-ziel a { font-size: 0.95rem; color: var(--accent); white-space: nowrap; }
+@media (max-width: 640px) { .leiste { position: relative; } .leiste .morgen { position: absolute; right: 0; top: 22px; font-size: 0.9rem; } .leiste .morgen .ziele { display: none; } }
 </style>
 
 <div class="wrap">
@@ -330,6 +338,7 @@ section.bald { --accent: var(--kupfer-tief); }
       <a href="#entdecken">Themen</a>
       <a href="#bald">Bald fällig</a>
       <button type="button" class="merk-oben" id="merk-oben">Merkliste<span class="n" id="merk-oben-zahl"></span></button>
+      <a class="morgen" href="https://morgenwaerts.rodday.de/" target="_blank" rel="noopener" aria-label="Morgenwärts, App zu den 17 Nachhaltigkeitszielen (öffnet neue Seite)">Morgenwärts<span class="ziele"> · 17 Ziele</span> <span aria-hidden="true">↗</span></a>
       <span class="thema" role="group" aria-label="Darstellung">
         <button type="button" data-thema="auto" aria-pressed="false">Auto</button>
         <button type="button" data-thema="light" aria-pressed="true">Hell</button>
@@ -434,6 +443,7 @@ section.bald { --accent: var(--kupfer-tief); }
 
     <section aria-labelledby="treffer-titel" id="ergebnisse">
       <div class="ergebnis-kopf">
+        <p class="un-ziel" id="un-ziel" hidden></p>
         <div class="zeile">
           <h2 id="treffer-titel"><span class="zahl" id="anzahl">0</span> <span id="treffer-text">Programme</span></h2>
           <div class="kopf-rechts">
@@ -862,6 +872,18 @@ function karte(t) {
 
 
 // Trennstellen für schmale Kacheln
+// Passendes UN-Nachhaltigkeitsziel je Thema; gleich in der App (src/ziele.ts) und in tools/seo.py
+const ZIELE = { bne: [4], natur_artenvielfalt: [15], klimaschutz: [13], klimaanpassung_stadtgruen: [11, 13], energie_gebaeude: [7], wasser_meere: [6, 14], wald: [15], landwirtschaft_ernaehrung: [2], kreislauf_konsum: [12], mobilitaet: [11], eine_welt: [4, 17], themenuebergreifend: [] };
+function zieleText(themen) {
+  const z = [...new Set(themen.flatMap(k => ZIELE[k] || []))].sort((a, b) => a - b);
+  return !z.length ? "17 UN-Ziele" : z.length === 1 ? `UN-Ziel ${z[0]}` : `UN-Ziele ${z.slice(0, -1).join(", ")} und ${z.at(-1)}`;
+}
+function zeichneZiel(themen) {
+  const box = $("un-ziel"); box.hidden = !themen.length; if (!themen.length) return box.replaceChildren();
+  const a = el("a", null, `${zieleText(themen)} · Morgenwärts ↗`); a.href = "https://morgenwaerts.rodday.de/"; a.target = "_blank"; a.rel = "noopener";
+  const namen = themen.map(k => k === "themenuebergreifend" ? "Themenübergreifend" : THEMEN[k]);
+  box.replaceChildren(el("b", null, namen.length > 2 ? `${namen.length} Themen` : namen.join(", ")), a);
+}
 const KACHEL = { bne: "BNE und Umwelt\u00adbildung", natur_artenvielfalt: "Natur und Arten\u00advielfalt", klimaschutz: "Klima\u00adschutz", klimaanpassung_stadtgruen: "Klima\u00adanpassung und Stadtgrün", landwirtschaft_ernaehrung: "Landwirt\u00adschaft und Ernährung", themenuebergreifend: "Themen\u00adübergreifend" };
 function zuDenErgebnissen() { $("ergebnisse").scrollIntoView({ behavior: "smooth", block: "start" }); }
 function setzeThemen(liste) { document.querySelectorAll('input[name="themen"]').forEach(i => { i.checked = liste.includes(i.value); }); }
@@ -950,6 +972,7 @@ function update(keepSichtbar) {
 
   const leer = !q.land && !q.wer && !q.themen.length && !q.arten.length && !q.schwer.length && !q.worte.length && q.bmin == null && q.bmax == null;
   $("anzahl").textContent = liste.length;
+  zeichneZiel(q.themen);
   $("treffer-text").textContent = leer ? (liste.length === 1 ? "Programm insgesamt" : "Programme insgesamt") : (liste.length === 1 ? "passendes Programm" : "passende Programme");
   const ruhend = ALLE.filter(p => p.ruht).length;
   $("erfasst").textContent = `${ALLE.length} Programme erfasst, davon ${ALLE.length - ruhend} mit laufender oder regelmäßiger Ausschreibung` +

@@ -68,3 +68,5 @@ dl.fakten dd { margin: 0; }
 .meta a.logo { display: block; width: 221px; height: 50px; background: url("logo-hell.svg") left center / contain no-repeat; }
 :root[data-theme="dark"] .meta a.logo { background-image: url("logo-dunkel.svg"); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .meta a.logo { background-image: url("logo-dunkel.svg"); } }
+
+.un-ziel { margin: 0 0 10px; font-size: 0.95rem; } .un-ziel a { color: var(--accent); }
