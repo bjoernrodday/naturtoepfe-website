@@ -1,7 +1,7 @@
 :root {
   --paper: #f9f6ee; --surface: #ffffff; --ink: #233958; --muted: #566375; --line: #d7d1c5; --kontur: #748092;
   --accent: #985d46; --accent-soft: #f5ebe4; --knopf: #233958; --knopf-text: #ffffff; --slate: #233958; --slate-soft: #eef1f5;
-  --stamp: #9d3940; --calm: #3f6152; --bildgrund: transparent; --licht-kuehl: #e1eaf2; --licht-warm: #eed7c4; --grund-oben: #fbf8f1;
+  --stamp: #9d3940; --calm: #3f6152; --licht-kuehl: #e1eaf2; --licht-warm: #eed7c4;
   --font-display: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
   --font-body: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
   --font-mono: var(--font-body);
@@ -9,10 +9,10 @@
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --paper: #151e2b; --surface: #202d3e; --ink: #f3eee3; --muted: #afbacb; --line: #3b4b61; --kontur: #74849a;
   --accent: #e0a78b; --accent-soft: #33323a; --knopf: #d4e1f3; --knopf-text: #151e2b; --slate: #f3eee3; --slate-soft: #2b3a4e;
-  --stamp: #ffacab; --calm: #a9cdb9; --bildgrund: #f9f6ee; --licht-kuehl: #1f3048; --licht-warm: #42302a; color-scheme: dark; } }
+  --stamp: #ffacab; --calm: #a9cdb9; --licht-kuehl: #1f3048; --licht-warm: #42302a; color-scheme: dark; } }
 :root[data-theme="dark"] { --paper: #151e2b; --surface: #202d3e; --ink: #f3eee3; --muted: #afbacb; --line: #3b4b61; --kontur: #74849a;
   --accent: #e0a78b; --accent-soft: #33323a; --knopf: #d4e1f3; --knopf-text: #151e2b; --slate: #f3eee3; --slate-soft: #2b3a4e;
-  --stamp: #ffacab; --calm: #a9cdb9; --bildgrund: #f9f6ee; --licht-kuehl: #1f3048; --licht-warm: #42302a; color-scheme: dark; }
+  --stamp: #ffacab; --calm: #a9cdb9; --licht-kuehl: #1f3048; --licht-warm: #42302a; color-scheme: dark; }
 * { box-sizing: border-box; }
 body { margin: 0; background: radial-gradient(min(900px, 120vw) 460px at 4% 40px, var(--licht-kuehl) 0%, transparent 72%) no-repeat, radial-gradient(min(950px, 120vw) 480px at 92% 110px, var(--licht-warm) 0%, transparent 70%) no-repeat, var(--paper); color: var(--ink); font: 18px/1.5 var(--font-body);
   padding: env(safe-area-inset-top, 0px) max(16px, env(safe-area-inset-right, 0px)) 64px max(16px, env(safe-area-inset-left, 0px)); }
