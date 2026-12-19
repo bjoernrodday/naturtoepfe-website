@@ -266,6 +266,23 @@ img.tag { display: var(--tag); } img.nacht { display: var(--nacht); }
 .themen, section.bald { border-top: 1px solid var(--line); padding-block: 40px 44px; }
 .themen h2, .bald h2, .recherche-kopf h2 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.8rem, 3.4vw, 2.25rem); line-height: 1.1; margin: 0; color: var(--ink); }
 .kacheln { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 30px 16px; margin-top: 28px; }
+/* App-Hinweis (Vorschlag B von ChatGPT, 19.12.2026): am Computer unter dem Flügelsamen, am Handy nach dem Formular. Ahornsamen auf Björns Wunsch höher, frei über der Karte. */
+.app-karte { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 16px; align-items: center; background: color-mix(in srgb, var(--surface) 62%, transparent); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px 14px 18px; overflow: hidden; }
+.app-karte::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--accent); }
+.app-karte img { width: 48px; height: 48px; border-radius: 11px; border: 1px solid var(--line); display: block; }
+.app-karte h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.56rem; line-height: 1.1; margin: 0; }
+.app-karte p { margin: 3px 0 0; font-size: 0.88rem; line-height: 1.35; color: var(--muted); }
+.app-laden { display: grid; justify-items: center; gap: 5px; font-size: 0.8rem; color: var(--muted); }
+.app-laden a { font-size: 0.92rem; font-weight: 600; text-decoration: none; white-space: nowrap; border: 1px solid var(--accent); border-radius: 8px; padding: 8px 14px; }
+.app-laden a:hover { background: var(--accent-soft); }
+@media (min-width: 861px) {
+  .buehne { grid-template-rows: 1fr auto auto; }
+  .buehne > div:first-child { grid-row: 1 / 3; }
+  .samenfeld { grid-column: 2; grid-row: 1; align-self: start; margin-top: -26px; }
+  .app-karte { grid-column: 2; grid-row: 2; }
+}
+@media (max-width: 1080px) { .app-karte { grid-template-columns: auto minmax(0, 1fr); } .app-karte img { align-self: start; } .app-laden { grid-column: 2; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin-top: 8px; } }
+@media (max-width: 860px) { .app-karte { margin-top: 14px; } }
 @media (max-width: 1000px) { .kacheln { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 640px) { .kacheln { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 8px; } }
 .kachel { display: grid; justify-items: center; align-content: start; gap: 8px; padding: 8px 4px 10px; border: 0; border-radius: 12px; background: none; color: var(--ink); font: inherit; cursor: pointer; text-align: center; transition: background .2s; }
@@ -360,6 +377,14 @@ section.bald { --accent: var(--kupfer-tief); }
       <p class="unterzeile">Deine Angaben bleiben in Deinem Browser. <a href="#recherche">Alle Filter</a></p>
     </div>
     <div class="samenfeld"><img class="samen tag" src="assets/bilder/ahornsamen.webp" width="1284" height="786" alt="" fetchpriority="high"><img class="samen nacht" src="assets/bilder/ahornsamen-nacht.webp" width="1284" height="786" alt="" loading="lazy"></div>
+    <aside class="app-karte" aria-labelledby="app-titel">
+      <img src="/apple-touch-icon.png" alt="" width="48" height="48">
+      <div>
+        <h2 id="app-titel">Fristen im Blick behalten</h2>
+        <p>Die App erinnert Dich an Fristen. Gespeicherte Programmdaten sind auch offline verfügbar.</p>
+      </div>
+      <div class="app-laden"><a href="https://apps.apple.com/de/app/id6848717148" target="_blank" rel="noopener">Zum App Store <span aria-hidden="true">↗</span></a><span>Kostenlos für iPhone und iPad</span></div>
+    </aside>
     <p class="kennzahlen">
       <span><b id="z-programme">–</b>Programme erfasst</span>
       <span><b id="z-laufend">–</b>mit laufender Ausschreibung</span>
