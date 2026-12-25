@@ -346,9 +346,8 @@ section.bald { --accent: var(--kupfer-tief); }
 .un-ziel b { font-family: var(--font-display); font-weight: 600; font-size: 1.45rem; line-height: 1.15; }
 .un-ziel a { font-size: 0.95rem; color: var(--accent); white-space: nowrap; }
 @media (max-width: 640px) { .leiste { position: relative; } .leiste .morgen { position: absolute; right: 0; top: 22px; font-size: 0.9rem; } .leiste .morgen .ziele { display: none; } }
-/* Stand der Daten oben (Björn, 25.12.2026): breit in der Kopfzeile, schmaler rechts unter der Linie */
-.leiste .stand-oben { font-size: 0.82rem; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
-@media (max-width: 1120px) { .leiste { position: relative; } .leiste .stand-oben { position: absolute; right: 0; top: calc(100% + 7px); line-height: 1.2; } }
+/* Stand der Daten oben (Björn, 25.12.2026): klein zwischen Einleitung und erstem Auswahlfeld */
+.buehne .stand-oben { margin: 8px 0 0; font-size: 0.8rem; line-height: 1.3; color: var(--muted); font-variant-numeric: tabular-nums; }
 </style>
 
 <div class="wrap">
@@ -359,7 +358,6 @@ section.bald { --accent: var(--kupfer-tief); }
       <a href="#bald">Bald fällig</a>
       <button type="button" class="merk-oben" id="merk-oben">Merkliste<span class="n" id="merk-oben-zahl"></span></button>
       <a class="morgen" href="https://morgenwaerts.rodday.de/" target="_blank" rel="noopener" aria-label="Morgenwärts, App zu den 17 Nachhaltigkeitszielen (öffnet neue Seite)">Morgenwärts<span class="ziele"> · 17 Ziele</span> <span aria-hidden="true">↗</span></a>
-      <span class="stand-oben" id="stand">Stand –</span>
       <span class="thema" role="group" aria-label="Darstellung">
         <button type="button" data-thema="auto" aria-pressed="false">Auto</button>
         <button type="button" data-thema="light" aria-pressed="true">Hell</button>
@@ -372,6 +370,7 @@ section.bald { --accent: var(--kupfer-tief); }
     <div>
       <h1 id="start-titel">Förderung für Dein Umweltprojekt</h1>
       <p class="lede">In drei Schritten zu passenden Programmen von EU, Bund, Ländern, Stiftungen und Fonds. <b>Kostenlos und ohne Anmeldung.</b></p>
+      <p class="stand-oben" id="stand">Stand –</p>
       <div class="fragen">
         <div class="feld"><label for="s-wer">Wer stellt den Antrag?<select id="s-wer"><option value="">Bitte wählen</option></select></label></div>
         <div class="feld"><label for="s-land">In welchem Bundesland?<select id="s-land"><option value="">Bitte wählen</option></select></label></div>
